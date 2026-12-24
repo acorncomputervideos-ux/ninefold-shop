@@ -1,5 +1,5 @@
 Ninefold Shelf 1
-issue 11
+issue 12
 date 24 December 2026
 sheet icons-c0ee5777.png
 
@@ -59,17 +59,21 @@ file corner-pocket-1.0.nfapp 92224 57a6080afaeef58275fe54484425dee4e9a976dba2f0f
 * The first: eight ball and nine ball
 
 item Dunfermline Manager
-version 2.0
+version 3.0
 shelf Games
 by Indigo Computers
 needs 1.0
 line Football management, season 1996-97
-about Run Dunfermline, or any of 153 other clubs in the English and Scottish leagues. Buy, sell, pick the team, choose the tactics and watch the match being played, all in 256 colours, as it should be.
+about Run Dunfermline, or any of 153 other clubs in the English and Scottish leagues. Buy, sell, pick the team, choose the tactics and watch the match being played, all in 256 colours, as it should be. Answer the papers, take a challenge, mind the weather, and keep your promises.
 icon 4
 opens Applications/Dunfermline Manager
 picture dunfermline-manager.jpg
-file dunfermline-manager-2.0.nfapp 435335 49f7381e6d297a489e9d5bb5a9e4e650ac687b657ab1cdd2c992563c57db35a9
-* The same as comes with Ninefold 1.2: get it again here if you have thrown it away
+file dunfermline-manager-3.0.nfapp 472920 fd6818288b4ab1f7e5e2db5f4db3de95c73c760d7b1b8fba05edcacf5e6d8606
+* The Office: your assistant's advice, friendlies to arrange, a holiday, records, medals and the next opponents
+* The papers ask questions, and print what you say
+* Seven challenges, from twelve points behind to nights in Europe
+* Weather that matters: rain, wind, snow, fog and heat, on the pitch and in the commentary
+* Derbies, internationals, loans for your boys, and a word with any player
 
 item Ninefold Doom
 version 1.0

@@ -46,7 +46,8 @@ icon = "dunfermline_app"
 picture = "dunfermline-manager.jpg"
 line = "Football management, season 1996-97"
 about = """Run Dunfermline, or any of 153 other clubs in the English and Scottish leagues. Buy, sell, pick the team,
-choose the tactics and watch the match being played, all in 256 colours, as it should be."""
+choose the tactics and watch the match being played, all in 256 colours, as it should be.
+Answer the papers, take a challenge, mind the weather, and keep your promises."""
 
 [[item]]
 name = "Ninefold Doom"
