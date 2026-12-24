@@ -3,6 +3,15 @@
 # catalogue.txt from the two. Plain letters only.
 
 [[item]]
+name = "Edwin's Night Out"
+shelf = "Games"
+icon = "nightout_app"
+picture = "edwins-night-out.jpg"
+line = "One cat, nine lives, all of London"
+about = """A magpie has stolen Edwin's bell, and he wants it back. Chase it over the rooftops, the market, the river, the snow and up the great clock:
+fifteen levels of washing lines, loose slates, owls, hedgehogs and the dog next door, with three golden bells hidden in each."""
+
+[[item]]
 name = "Ninefold"
 shelf = "System"
 icon = "installer_app"

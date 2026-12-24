@@ -1,7 +1,23 @@
 Ninefold Shelf 1
-issue 21
+issue 22
 date 24 December 2026
-sheet icons-62725d81.png
+sheet icons-f68ab64c.png
+
+item Edwin's Night Out
+version 1.0
+shelf Games
+by Indigo Computers
+needs 1.0
+line One cat, nine lives, all of London
+about A magpie has stolen Edwin's bell, and he wants it back. Chase it over the rooftops, the market, the river, the snow and up the great clock: fifteen levels of washing lines, loose slates, owls, hedgehogs and the dog next door, with three golden bells hidden in each.
+icon 0
+opens Applications/Edwin's Night Out
+picture edwins-night-out.jpg
+file edwin-s-night-out-1.0.nfapp 2199818 aa9897393fb584c98e342e5520cd774fd9984818d65308a1d2bd7ab21bf6e121
+* A platform game: chase the magpie that stole the bell
+* Fifteen levels, from the rooftops to the top of the clock
+* Arrows prowl and climb, Space jumps, X pounces
+* Edwin has his hat on until Twelfth Night
 
 item Ninefold
 version 1.5
@@ -10,7 +26,7 @@ by Indigo Computers
 needs 1.0
 line The system itself
 about The newest Ninefold. It is fetched like everything else here, and Software Update then installs it as the computer restarts. Your documents and settings are left alone, and the version before is kept.
-icon 0
+icon 1
 file ninefold-1.5-update.zip 15785699 0b4990ca476273305b07a503bbc4ebc1c58807612a6ada0832a7d0c4bbc8c7c1
 * Christmas: fairy lights under the menu bar, and snow that falls behind your windows and settles on them
 * Edwin has a hat for it, and leaves his footprints in the snow
@@ -24,7 +40,7 @@ by Indigo Computers
 needs 1.0
 line A murder mystery in the London of the 1920s
 about London, a foggy night in 1926. Sir Hector Marchbanks has been shot in a locked study, and a broken clock says when. Mr. Anatole Tessel does not believe the clock. Point and click, in proper pixel art, with music: 29 places, thirty people, one murderer. And in the box on the shelf, a board game with a different murderer every time. New: the same pixel art in much better light, and a tidier panel in lacquer and brass. Twelve short cases, an album of cigarette cards, cuttings and records to fill, who is who in the notebook, and a cat to stroke.
-icon 1
+icon 2
 opens Applications/Death Keeps Time
 picture death-keeps-time.jpg
 file death-keeps-time-4.0.nfapp 4538193 f4e41e13cc859eb95884a4ca1b3156e2fa036671adb00a57590fec12f5c3fd1a
@@ -41,7 +57,7 @@ by Indigo Computers
 needs 1.2
 line Snooker and pool in three dimensions
 about Get down behind the cue, walk round the table, or see it all from above. Snooker, six reds, eight ball and nine ball against six people, from Doris (here for the sherry) to the Professor, or a friend. With spin, and every stroke to see again.
-icon 2
+icon 3
 opens Applications/Green Baize
 picture green-baize.jpg
 file green-baize-1.0.nfapp 104865 cc9f5bfc0f09a2296a4026fed1d873f0b206661b1a721c7b82618ecfb1194f0f
@@ -54,7 +70,7 @@ by Indigo Computers
 needs 1.2
 line Pool, seen from above
 about Eight ball and nine ball in a hall that never shuts. Aim, pull back, put some spin on it, and let go. Six people to beat, a friend to take turns with, or the table to yourself, where a stroke can be taken back.
-icon 3
+icon 4
 opens Applications/Corner Pocket
 picture corner-pocket.jpg
 file corner-pocket-1.0.nfapp 92224 57a6080afaeef58275fe54484425dee4e9a976dba2f0f375db423c2b443dfa80
@@ -67,7 +83,7 @@ by Indigo Computers
 needs 1.0
 line Football management, season 1996-97
 about Run Dunfermline, or any of 153 other clubs in the English and Scottish leagues. Buy, sell, pick the team, choose the tactics and watch the match being played, all in 256 colours, as it should be. New: a bigger, better match with a proper stand behind it, and every page tidied. Answer the papers, take a challenge, mind the weather, and keep your promises.
-icon 4
+icon 5
 opens Applications/Dunfermline Manager
 picture dunfermline-manager.jpg
 file dunfermline-manager-4.0.nfapp 505278 9648767dd862560c1fb17bef2d5c597fd95820448d69b73ab6912f4833cac039
@@ -84,7 +100,7 @@ by Indigo Computers
 needs 1.0
 line The famous one, with a whole free game to play
 about The real engine, which its makers gave away as free software, with Freedoom: two games of its own, 68 levels, by people all over the world. Or bring your own DOOM.WAD. Sound, music, saved games, the whole screen. Not for small children.
-icon 5
+icon 6
 opens Applications/Ninefold Doom
 picture ninefold-doom.jpg
 file ninefold-doom-1.0.nfapp 22190417 2df9c2b8bb3a1dc95528eb84249450ad853960fa5a014754468b2d86f0bd3a0e
@@ -100,7 +116,7 @@ by Indigo Computers
 needs 1.0
 line Build a town, and keep it happy
 about Roads, houses, factories, power, and people with opinions about all of them. Mind the budget, mind the traffic, and mind the giant cat.
-icon 6
+icon 7
 opens Applications/Nimby
 picture nimby.jpg
 file nimby-1.0.nfapp 182331 42f888c8e1df2202fe560c72ce66fb3e23fdfad7cb5b656449c86353c712b7ba
@@ -113,7 +129,7 @@ by Indigo Computers
 needs 1.0
 line A 16-bit pinball table under the coloured lights
 about One table, a fairground after dark. Light the letters, ride the big wheel, and get two balls going for the jackpot. Z and / work the flippers. All drawn in 32 colours, as a home computer of 1990 would have.
-icon 7
+icon 8
 opens Applications/Night Fair
 picture night-fair.jpg
 file night-fair-2.0.nfapp 124456 470e5e1d36c5bd0205799be3bce6edaf02d09215743ac47809433380d2852732
@@ -128,7 +144,7 @@ by Indigo Computers
 needs 1.0
 line Miniature golf, nine holes
 about Nine holes, each more awkward than the last. Pull back from the ball, let go, and try to look as if you meant it. For one to four players.
-icon 8
+icon 9
 opens Applications/Nine Greens
 picture nine-greens.jpg
 file nine-greens-1.0.nfapp 66550 a1220804ec0687ce4512ba1b139d6b2fa489e7113fae0f8f027261552cfb4fb4
@@ -141,7 +157,7 @@ by Indigo Computers
 needs 1.0
 line Fly a paper plane over four little worlds
 about A flying game in three dimensions, over four little worlds. Steer through the rings, pick up the stars, save your puffs of wind for when you need them, or just fly about and look at the view.
-icon 9
+icon 10
 opens Applications/Paper Wings
 picture paper-wings.jpg
 file paper-wings-1.0.nfapp 163277 c4dca910431c0eaad3c5c4dfcdacdb08e97871b35bc7b1ac53b1a50dcb22267b
@@ -154,7 +170,7 @@ by Indigo Computers
 needs 1.0
 line A mystery in words, inside an old computer
 about Somebody has switched the computer on, after a long time. You are a very small program, and you must be here to do something. Type what you would like to do, talk to those you meet, and draw your map as you go.
-icon 10
+icon 11
 opens Applications/Lost Cluster
 picture lost-cluster.jpg
 file lost-cluster-1.0.nfapp 85048 9983550784b3c2f6b9995ede0b57db58cff3bce28eb1daab4dc0096353bc73a6
@@ -167,7 +183,7 @@ by Indigo Computers
 needs 1.0
 line Against the computer, or a friend
 about Six levels, from Pawn, who is kind, to King, who is not. It takes moves back, gives hints, and keeps your games.
-icon 11
+icon 12
 opens Applications/Chess
 picture chess.jpg
 file chess-1.0.nfapp 78176 da1489c09be6881e38083c33721ac76955a17f6552c76b0503e841000a81b133
@@ -180,7 +196,7 @@ by Indigo Computers
 needs 1.0
 line The card game that ate the office
 about Seven columns, four aces, and a tidy green table. Undo as much as you like, and see what happens when you win.
-icon 12
+icon 13
 opens Applications/Patience
 picture patience.jpg
 file patience-1.0.nfapp 66586 1d9fcf1139d3ad6e7f4e3e6b91a86c792f7aec80f7281e0386669476957c6166
@@ -193,7 +209,7 @@ by Indigo Computers
 needs 1.0
 line Three toys for your desk
 about A lava lamp in five colours, a snow globe to pick up and shake, and five steel balls that clack. Dim the lights, wind the key for a carol, and get no work done.
-icon 13
+icon 14
 opens Applications/Knick-Knacks
 picture knick-knacks.jpg
 file knick-knacks-1.0.nfapp 470631 3787ac3d8efe9ad5c7ba59a25d5a4c2826ed62e9bbd1c51e263b25f83e44b857
@@ -209,7 +225,7 @@ by Indigo Computers
 needs 1.0
 line Internet Relay Chat
 about Rooms full of people talking about everything, on as many as six networks at once, over secure lines. A list of rooms, private talks, and a sound when somebody calls you.
-icon 14
+icon 15
 opens Applications/Party Line
 picture party-line.jpg
 file party-line-1.0.nfapp 88100 0dad2130d559d86febaed32bea7488f278474c057a03c71db352564b2154c300
@@ -226,7 +242,7 @@ by Indigo Computers
 needs 1.0
 line Read the web
 about Pages, pictures, forms, tabs and bookmarks, over secure connections. It doesn't run the programs inside pages, which makes it quick, quiet and hard to follow about.
-icon 15
+icon 16
 opens Applications/Web Browser
 picture web-browser.jpg
 file web-browser-3.1.nfapp 259342 2cc74e85bb253587e1b4d06378da18483dff832994cc7cd8ebfe76ee534e36ec
@@ -239,7 +255,7 @@ by Indigo Computers
 needs 1.4
 line The news, delivered
 about Choose the papers and websites you like and read their news on one front page, with pictures, folders and a place for the stories worth keeping. It reads RSS and Atom, and needs no account. Edwin brings it over when some comes.
-icon 16
+icon 17
 opens Applications/Paper Round
 picture paper-round.jpg
 file paper-round-1.0.nfapp 172822 54a0c291ab1644643bac8192a87c61d1cfbf9733401a3231f64272814af7eaed
@@ -256,7 +272,7 @@ by Indigo Computers
 needs 1.0
 line Electronic mail
 about Read and write your mail, with pictures and attachments, on an account that speaks IMAP. The line is always secure.
-icon 17
+icon 18
 opens Applications/Letterbox
 file letterbox-1.0.nfapp 100251 d08b61913c814683d725b5e693a62f8002ea2bd9f036126bb2f2b3f7c579d46d
 * The same as comes with Ninefold 1.2: get it again here if you have thrown it away
@@ -268,7 +284,7 @@ by Indigo Computers
 needs 1.0
 line Your music, and radio from everywhere
 about A library, playlists and search for your MP3s, radio stations from all over the world, and lights that dance to it all, on the whole screen if you like.
-icon 18
+icon 19
 opens Applications/Jukebox
 picture jukebox.jpg
 file jukebox-1.0.nfapp 127960 ecf243c15886a0cf5ffb63dd31edb6f8c3a6e8682bc062aadc3e47757c3dc746
@@ -281,7 +297,7 @@ by Indigo Computers
 needs 1.0
 line Make programs of your own
 about Put buttons and pictures in a window, say in a few plain words what they do, and press Run. When you are pleased with it, turn it into a real application for the desktop.
-icon 19
+icon 20
 opens Applications/Tinker
 picture tinker.jpg
 file tinker-1.0.nfapp 248201 5d1d12a8502838bfe7e482cb0e8d9f5469f5986e7344678bd2e06537e8bc57e3
@@ -294,7 +310,7 @@ by Indigo Computers
 needs 1.2
 line This shop
 about Everything made for Ninefold in one place. New games and new versions of what you have appear here by themselves.
-icon 20
+icon 21
 opens Applications/Corner Shop
 file corner-shop-1.1.nfapp 62646 160dc07be2a5cbd21fc325c73acfe30fc8d29c6a600512b977ffeb98301f577e
 * A new shop front, in a street at dusk, and a new icon
