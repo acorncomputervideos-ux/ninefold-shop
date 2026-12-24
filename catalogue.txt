@@ -1,10 +1,10 @@
 Ninefold Shelf 1
-issue 24
+issue 45
 date 24 December 2026
 sheet icons-164cfece.png
 
 item Skirting Board Grand Prix
-version 1.0
+version 1.1
 shelf Games
 by Indigo Computers
 needs 1.4
@@ -13,14 +13,12 @@ about Race a bus, a tractor, an ice cream van or a cat in a roller skate round t
 icon 0
 opens Applications/Skirting Board Grand Prix
 picture skirting-board-grand-prix.jpg
-file skirting-board-grand-prix-1.0.nfapp 3537625 f9d08ba621aaadd0d8b74f3ce4f1e029010349633858e7be35b51e85561f26f4
-* The first edition.
-* Eight tracks round the house, and eight very small cars.
-* A Grand Prix, single races, and the clock with a ghost to beat.
-* Two players at one keyboard, each with half the screen.
+file skirting-board-grand-prix-1.1.nfapp 3544409 18d3d8e8416c9504f5d562cffa7dfca65fa9702ac07ee0ba5f66e529b0d84e5c
+* Drag the corner of the window and the picture grows with it
+* A new Window menu: as big as fits, or the usual size again
 
 item Edwin's Night Out
-version 1.0
+version 1.1
 shelf Games
 by Indigo Computers
 needs 1.0
@@ -29,28 +27,26 @@ about A magpie has stolen Edwin's bell, and he wants it back. Chase it over the 
 icon 1
 opens Applications/Edwin's Night Out
 picture edwins-night-out.jpg
-file edwin-s-night-out-1.0.nfapp 2199818 aa9897393fb584c98e342e5520cd774fd9984818d65308a1d2bd7ab21bf6e121
-* A platform game: chase the magpie that stole the bell
-* Fifteen levels, from the rooftops to the top of the clock
-* Arrows prowl and climb, Space jumps, X pounces
-* Edwin has his hat on until Twelfth Night
+file edwin-s-night-out-1.1.nfapp 2206008 489dc058711862f78136c8ef718b459702ee2d1d57d111ccd89ae0553b377863
+* Drag the corner of the window and the picture grows with it
+* A new Window menu: as big as fits, or the usual size again
 
 item Ninefold
-version 1.5
+version 1.6
 shelf System
 by Indigo Computers
 needs 1.0
 line The system itself
 about The newest Ninefold. It is fetched like everything else here, and Software Update then installs it as the computer restarts. Your documents and settings are left alone, and the version before is kept.
 icon 2
-file ninefold-1.5-update.zip 15785699 0b4990ca476273305b07a503bbc4ebc1c58807612a6ada0832a7d0c4bbc8c7c1
-* Christmas: fairy lights under the menu bar, and snow that falls behind your windows and settles on them
-* Edwin has a hat for it, and leaves his footprints in the snow
-* It comes by itself every December, once the clock is set: Special > Snow and Lights turns it off, or on at any time
-* From 1.4: the Living Desktop, and Edwin brings you your mail. From 1.3: Glass, a smooth look, in Appearance
+file ninefold-1.6-update.zip 26130534 2343af13e2a4bb7108cdd118e974615d18f5f836e56fb7faeac03a62b7a41542
+* Drag the corner of a window to make it another size: nearly every program can now, and the box beside the title fills the screen
+* Games on the whole screen: Command-F, or the new Window menu. Move the pointer to the very top for the menus
+* In Patience, Send Cards Home is now Command-E
+* From 1.5: Christmas, snow on your windows and Edwin's hat, each December
 
 item Death Keeps Time
-version 4.0
+version 4.1
 shelf Games
 by Indigo Computers
 needs 1.0
@@ -59,15 +55,12 @@ about London, a foggy night in 1926. Sir Hector Marchbanks has been shot in a lo
 icon 3
 opens Applications/Death Keeps Time
 picture death-keeps-time.jpg
-file death-keeps-time-4.0.nfapp 4538193 f4e41e13cc859eb95884a4ca1b3156e2fa036671adb00a57590fec12f5c3fd1a
-* People are lit by the lamps and fires of the room they stand in
-* Polished floors and wet streets reflect
-* A new panel in lacquer and brass, with pictures for the verbs
-* Speech is easy to read over any room
-* Proper buttons, new cards and frames; saved games go on
+file death-keeps-time-4.1.nfapp 4545366 1210c880febbb3e033911175c6fdc489ae9195d74f3d51286b10c6140e2721dd
+* The whole screen: Command-F, or the new Window menu. Move the pointer to the very top for the menus
+* Drag the corner of the window and the picture grows with it
 
 item Green Baize
-version 1.0
+version 1.1
 shelf Games
 by Indigo Computers
 needs 1.2
@@ -76,11 +69,12 @@ about Get down behind the cue, walk round the table, or see it all from above. S
 icon 4
 opens Applications/Green Baize
 picture green-baize.jpg
-file green-baize-1.0.nfapp 104865 cc9f5bfc0f09a2296a4026fed1d873f0b206661b1a721c7b82618ecfb1194f0f
-* The first: snooker, six reds, eight ball and nine ball
+file green-baize-1.1.nfapp 108501 e3b1d929d2e15c9a56a070813e732b92dcbc328654f4851426a210f85a424508
+* Drag the corner of the window and the picture grows with it
+* A new Window menu: as big as fits, or the usual size again
 
 item Corner Pocket
-version 1.0
+version 1.1
 shelf Games
 by Indigo Computers
 needs 1.2
@@ -89,11 +83,12 @@ about Eight ball and nine ball in a hall that never shuts. Aim, pull back, put s
 icon 5
 opens Applications/Corner Pocket
 picture corner-pocket.jpg
-file corner-pocket-1.0.nfapp 92224 57a6080afaeef58275fe54484425dee4e9a976dba2f0f375db423c2b443dfa80
-* The first: eight ball and nine ball
+file corner-pocket-1.1.nfapp 96477 e93edc029eca9304a58c4fbc210cd3a35d289db70d265d3539f005feda3b6c92
+* The whole screen: Command-F, or the new Window menu. Move the pointer to the very top for the menus
+* Drag the corner of the window and the picture grows with it
 
 item Dunfermline Manager
-version 4.0
+version 4.1
 shelf Games
 by Indigo Computers
 needs 1.0
@@ -102,12 +97,9 @@ about Run Dunfermline, or any of 153 other clubs in the English and Scottish lea
 icon 6
 opens Applications/Dunfermline Manager
 picture dunfermline-manager.jpg
-file dunfermline-manager-4.0.nfapp 505278 9648767dd862560c1fb17bef2d5c597fd95820448d69b73ab6912f4833cac039
-* The match: a taller view, a two-tier stand, better players, light and shadow
-* A tidy menu in four groups, with a picture for each page
-* The news is a newspaper, with photographs
-* A proper pitch and numbered shirts on the team page
-* The ground drawn in perspective; coloured tags and tiles in every list
+file dunfermline-manager-4.1.nfapp 512871 f5cd026c61dea564e6c7f9ff9b5b7634e147a9857355b31263aa8da026f9e82a
+* The whole screen: Command-F, or the new Window menu. Move the pointer to the very top for the menus
+* Drag the corner of the window and the picture grows with it
 
 item Ninefold Doom
 version 1.0
@@ -126,7 +118,7 @@ file ninefold-doom-1.0.nfapp 22190417 2df9c2b8bb3a1dc95528eb84249450ad853960fa5a
 * On the whole screen or in a window, with sound, music and saved games
 
 item Nimby
-version 1.0
+version 1.1
 shelf Games
 by Indigo Computers
 needs 1.0
@@ -135,11 +127,12 @@ about Roads, houses, factories, power, and people with opinions about all of the
 icon 8
 opens Applications/Nimby
 picture nimby.jpg
-file nimby-1.0.nfapp 182331 42f888c8e1df2202fe560c72ce66fb3e23fdfad7cb5b656449c86353c712b7ba
-* The same as comes with Ninefold 1.2: get it again here if you have thrown it away
+file nimby-1.1.nfapp 189276 215e2651e9cd1b781471c8a654c37cd57053164df3a7cbeaa87b1df001648be8
+* The whole screen: Command-F, or the new Window menu. Move the pointer to the very top for the menus
+* Drag the corner of the window and the picture grows with it
 
 item Night Fair
-version 2.0
+version 2.1
 shelf Games
 by Indigo Computers
 needs 1.0
@@ -148,13 +141,12 @@ about One table, a fairground after dark. Light the letters, ride the big wheel,
 icon 9
 opens Applications/Night Fair
 picture night-fair.jpg
-file night-fair-2.0.nfapp 124456 470e5e1d36c5bd0205799be3bce6edaf02d09215743ac47809433380d2852732
-* Drawn all over again as a 16-bit home computer had it: 32 colours, a sunset sky, chrome and copper
-* A dot display for the score, bars of light down the sky for a jackpot, and stripes everywhere
-* The table, the rules and your best scores are as they were
+file night-fair-2.1.nfapp 131210 ff65ba3ee8e8f2e78d965ed923521ebbb9351e6b09ca5c557d73d0f226b1ed7e
+* The whole screen: Command-F, or the new Window menu. Move the pointer to the very top for the menus
+* Drag the corner of the window and the picture grows with it
 
 item Nine Greens
-version 1.0
+version 1.1
 shelf Games
 by Indigo Computers
 needs 1.0
@@ -163,11 +155,12 @@ about Nine holes, each more awkward than the last. Pull back from the ball, let 
 icon 10
 opens Applications/Nine Greens
 picture nine-greens.jpg
-file nine-greens-1.0.nfapp 66550 a1220804ec0687ce4512ba1b139d6b2fa489e7113fae0f8f027261552cfb4fb4
-* The same as comes with Ninefold 1.2: get it again here if you have thrown it away
+file nine-greens-1.1.nfapp 72418 4ac896a4cca2c8d31ee328ea90df6e8329572c8ef5c652b20f41e7d0a846cbd2
+* The whole screen: Command-F, or the new Window menu. Move the pointer to the very top for the menus
+* Drag the corner of the window and the picture grows with it
 
 item Paper Wings
-version 1.0
+version 1.1
 shelf Games
 by Indigo Computers
 needs 1.0
@@ -176,11 +169,12 @@ about A flying game in three dimensions, over four little worlds. Steer through 
 icon 11
 opens Applications/Paper Wings
 picture paper-wings.jpg
-file paper-wings-1.0.nfapp 163277 c4dca910431c0eaad3c5c4dfcdacdb08e97871b35bc7b1ac53b1a50dcb22267b
-* The same as comes with Ninefold 1.2: get it again here if you have thrown it away
+file paper-wings-1.1.nfapp 169036 9abdcba0e35f95da6f94eb3e56ffab2ad8f59376973e1615b1d292fef2490ded
+* Drag the corner of the window and the picture grows with it
+* A new Window menu: as big as fits, or the usual size again
 
 item Lost Cluster
-version 1.0
+version 1.1
 shelf Games
 by Indigo Computers
 needs 1.0
@@ -189,11 +183,12 @@ about Somebody has switched the computer on, after a long time. You are a very s
 icon 12
 opens Applications/Lost Cluster
 picture lost-cluster.jpg
-file lost-cluster-1.0.nfapp 85048 9983550784b3c2f6b9995ede0b57db58cff3bce28eb1daab4dc0096353bc73a6
-* The same as comes with Ninefold 1.2: get it again here if you have thrown it away
+file lost-cluster-1.1.nfapp 90567 0a78377c458167a13d041bdd7a3050e206fca376bfadbd02fba25cec61d3b59a
+* The whole screen: Command-F, or the new Window menu. Move the pointer to the very top for the menus
+* Drag the corner of the window and the picture grows with it
 
 item Chess
-version 1.0
+version 1.1
 shelf Games
 by Indigo Computers
 needs 1.0
@@ -202,11 +197,12 @@ about Six levels, from Pawn, who is kind, to King, who is not. It takes moves ba
 icon 13
 opens Applications/Chess
 picture chess.jpg
-file chess-1.0.nfapp 78176 da1489c09be6881e38083c33721ac76955a17f6552c76b0503e841000a81b133
-* The same as comes with Ninefold 1.2: get it again here if you have thrown it away
+file chess-1.1.nfapp 82877 4c77eea4476fc5cec4d6d032cace05229e557ae3cbba7d1d2514243f9e6acd31
+* The whole screen: Command-F, or the new Window menu. Move the pointer to the very top for the menus
+* Drag the corner of the window and the picture grows with it
 
 item Patience
-version 1.0
+version 1.1
 shelf Games
 by Indigo Computers
 needs 1.0
@@ -215,11 +211,13 @@ about Seven columns, four aces, and a tidy green table. Undo as much as you like
 icon 14
 opens Applications/Patience
 picture patience.jpg
-file patience-1.0.nfapp 66586 1d9fcf1139d3ad6e7f4e3e6b91a86c792f7aec80f7281e0386669476957c6166
-* The same as comes with Ninefold 1.2: get it again here if you have thrown it away
+file patience-1.1.nfapp 72295 51b8e6b3a81cc76063b999ea79630fae91f735328cff320daf147f9f3c2bf36d
+* The whole screen: Command-F, or the new Window menu. Move the pointer to the very top for the menus
+* Drag the corner of the window and the picture grows with it
+* Send Cards Home is now Command-E
 
 item Knick-Knacks
-version 1.0
+version 1.1
 shelf Applications
 by Indigo Computers
 needs 1.0
@@ -228,14 +226,12 @@ about A lava lamp in five colours, a snow globe to pick up and shake, and five s
 icon 15
 opens Applications/Knick-Knacks
 picture knick-knacks.jpg
-file knick-knacks-1.0.nfapp 470631 3787ac3d8efe9ad5c7ba59a25d5a4c2826ed62e9bbd1c51e263b25f83e44b857
-* A lava lamp, with wax in five colours: click it to change them
-* A snow globe: pick it up with the mouse and shake it
-* Five steel balls: drag some back and let go
-* Dim the lights, or wind the key for a music box
+file knick-knacks-1.1.nfapp 474247 2217855ce7b419e30836d2983a4572dc4d461ebe943490954912c3382db60ac8
+* The whole screen: Command-F, or the new Window menu. Move the pointer to the very top for the menus
+* Drag the corner of the window and the picture grows with it
 
 item Party Line
-version 1.0
+version 1.1
 shelf Internet
 by Indigo Computers
 needs 1.0
@@ -244,12 +240,9 @@ about Rooms full of people talking about everything, on as many as six networks 
 icon 16
 opens Applications/Party Line
 picture party-line.jpg
-file party-line-1.0.nfapp 88100 0dad2130d559d86febaed32bea7488f278474c057a03c71db352564b2154c300
-* Internet Relay Chat: rooms full of people, talking about everything
-* As many as six networks at once, over secure lines
-* A room list, private talks, and a sound when somebody calls you
-* Accounts, colours, names finished with Tab, and /help for the rest
-* Comes back by itself if the line goes
+file party-line-1.1.nfapp 92360 597aa2737e171f4026a725dadc9bf4bbef67ae8a52b29488b8cb3a2a1c8a07a5
+* Drag the corner of the window to any size, and everything in it finds its new place
+* The box beside the title makes it as big as fits
 
 item Web Browser
 version 3.1
@@ -265,7 +258,7 @@ file web-browser-3.1.nfapp 259342 2cc74e85bb253587e1b4d06378da18483dff832994cc7c
 * Opens addresses that other programs hand it, such as stories from Paper Round
 
 item Paper Round
-version 1.0
+version 1.1
 shelf Internet
 by Indigo Computers
 needs 1.4
@@ -274,15 +267,12 @@ about Choose the papers and websites you like and read their news on one front p
 icon 18
 opens Applications/Paper Round
 picture paper-round.jpg
-file paper-round-1.0.nfapp 172822 54a0c291ab1644643bac8192a87c61d1cfbf9733401a3231f64272814af7eaed
-* New: read the news from the papers and websites you choose
-* A front page made from what you haven't read yet
-* Finds a website's news by itself: just type its address
-* Folders, saved stories, search, and words you'd rather not hear about
-* Edwin brings the news when there is some
+file paper-round-1.1.nfapp 178846 43499f46a8b78b9732e870fe472b635cb3b9a3c4ac2be574ff95fcf17ecfa42e
+* Drag the corner of the window to any size, and everything in it finds its new place
+* The box beside the title makes it as big as fits
 
 item Letterbox
-version 1.0
+version 1.1
 shelf Internet
 by Indigo Computers
 needs 1.0
@@ -290,8 +280,9 @@ line Electronic mail
 about Read and write your mail, with pictures and attachments, on an account that speaks IMAP. The line is always secure.
 icon 19
 opens Applications/Letterbox
-file letterbox-1.0.nfapp 100251 d08b61913c814683d725b5e693a62f8002ea2bd9f036126bb2f2b3f7c579d46d
-* The same as comes with Ninefold 1.2: get it again here if you have thrown it away
+file letterbox-1.1.nfapp 106469 2e1329b778b7810296b3dd13abec4f9b9c1bc922bb6078c25edaf024d7ed4786
+* Drag the corner of the window to any size, and everything in it finds its new place
+* The box beside the title makes it as big as fits
 
 item Jukebox
 version 1.0
@@ -307,7 +298,7 @@ file jukebox-1.0.nfapp 127960 ecf243c15886a0cf5ffb63dd31edb6f8c3a6e8682bc062aadc
 * The same as comes with Ninefold 1.2: get it again here if you have thrown it away
 
 item Death Takes the Sleeper
-version 1.0
+version 1.1
 shelf Games
 by Indigo Computers
 needs 1.4
@@ -316,14 +307,13 @@ about Hogmanay, 1927. The Night Mail to the Highlands is fast in the snow, there
 icon 21
 opens Applications/Death Takes the Sleeper
 picture death-takes-the-sleeper.jpg
-file death-takes-the-sleeper-1.0.nfapp 4441212 b33f48046df0f8475e36f4ecdc8616f905e9787532181c257c37aa6dc798067f
-* A new mystery for Mr. Anatole Tessel, on a night train fast in the snow
-* Twenty-two scenes, sixteen people, and ten new tunes
-* A notebook that says who is who, and a board with string
-* Eight wrong answers, each with an ending of its own
+file death-takes-the-sleeper-1.1.nfapp 4448287 8ffe1c500d576916bf5303873944979021f0bee9ddcb016bcc53c37c4054388d
+* The whole screen: Command-F, or the new Window menu. Move the pointer to the very top for the menus
+* Drag the corner of the window and the picture grows with it
+* The music no longer ticks
 
 item Tinker
-version 1.0
+version 1.1
 shelf Applications
 by Indigo Computers
 needs 1.0
@@ -332,11 +322,12 @@ about Put buttons and pictures in a window, say in a few plain words what they d
 icon 22
 opens Applications/Tinker
 picture tinker.jpg
-file tinker-1.0.nfapp 248201 5d1d12a8502838bfe7e482cb0e8d9f5469f5986e7344678bd2e06537e8bc57e3
-* The same as comes with Ninefold 1.2: get it again here if you have thrown it away
+file tinker-1.1.nfapp 256524 51738c49cdedd48fda2dbdaaff8f1b11eb6884391de92cdac2faa866bb3ad3fa
+* Drag the corner of the window to any size, and everything in it finds its new place
+* The box beside the title makes it as big as fits
 
 item Corner Shop
-version 1.1
+version 1.2
 shelf Applications
 by Indigo Computers
 needs 1.2
@@ -344,6 +335,6 @@ line This shop
 about Everything made for Ninefold in one place. New games and new versions of what you have appear here by themselves.
 icon 23
 opens Applications/Corner Shop
-file corner-shop-1.1.nfapp 62646 160dc07be2a5cbd21fc325c73acfe30fc8d29c6a600512b977ffeb98301f577e
-* A new shop front, in a street at dusk, and a new icon
-* The shelf has moved to a project of its own: this version looks there
+file corner-shop-1.2.nfapp 67436 6fcb30df516306945337be76ae8222f9d3812e4d7fdcb427a1a0f8795958caf8
+* Drag the corner of the window to any size, and everything in it finds its new place
+* The box beside the title makes it as big as fits
