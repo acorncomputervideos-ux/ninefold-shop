@@ -1,7 +1,7 @@
 Ninefold Shelf 1
-issue 14
+issue 17
 date 24 December 2026
-sheet icons-c0ee5777.png
+sheet icons-f3d035ff.png
 
 item Ninefold
 version 1.4
@@ -204,7 +204,7 @@ file party-line-1.0.nfapp 88100 0dad2130d559d86febaed32bea7488f278474c057a03c71d
 * Comes back by itself if the line goes
 
 item Web Browser
-version 1.0
+version 1.1
 shelf Internet
 by Indigo Computers
 needs 1.0
@@ -213,8 +213,25 @@ about Pages, pictures, forms, tabs and bookmarks, over secure connections. It do
 icon 14
 opens Applications/Web Browser
 picture web-browser.jpg
-file web-browser-1.0.nfapp 259283 47249b9eb58fe9ad359dc65684c80ba7797ae86190bdbf8c90eb1fcaea0dadb1
-* The same as comes with Ninefold 1.2: get it again here if you have thrown it away
+file web-browser-1.1.nfapp 259335 11a8c24efdbbd043360340c6805cc80db59e0f10a0084f7a23d22bcd82f934c5
+* Opens addresses that other programs hand it, such as stories from Paper Round
+
+item Paper Round
+version 1.0
+shelf Internet
+by Indigo Computers
+needs 1.4
+line The news, delivered
+about Choose the papers and websites you like and read their news on one front page, with pictures, folders and a place for the stories worth keeping. It reads RSS and Atom, and needs no account. Edwin brings it over when some comes.
+icon 15
+opens Applications/Paper Round
+picture paper-round.jpg
+file paper-round-1.0.nfapp 172822 54a0c291ab1644643bac8192a87c61d1cfbf9733401a3231f64272814af7eaed
+* New: read the news from the papers and websites you choose
+* A front page made from what you haven't read yet
+* Finds a website's news by itself: just type its address
+* Folders, saved stories, search, and words you'd rather not hear about
+* Edwin brings the news when there is some
 
 item Letterbox
 version 1.0
@@ -223,7 +240,7 @@ by Indigo Computers
 needs 1.0
 line Electronic mail
 about Read and write your mail, with pictures and attachments, on an account that speaks IMAP. The line is always secure.
-icon 15
+icon 16
 opens Applications/Letterbox
 file letterbox-1.0.nfapp 100251 d08b61913c814683d725b5e693a62f8002ea2bd9f036126bb2f2b3f7c579d46d
 * The same as comes with Ninefold 1.2: get it again here if you have thrown it away
@@ -235,7 +252,7 @@ by Indigo Computers
 needs 1.0
 line Your music, and radio from everywhere
 about A library, playlists and search for your MP3s, radio stations from all over the world, and lights that dance to it all, on the whole screen if you like.
-icon 16
+icon 17
 opens Applications/Jukebox
 picture jukebox.jpg
 file jukebox-1.0.nfapp 127960 ecf243c15886a0cf5ffb63dd31edb6f8c3a6e8682bc062aadc3e47757c3dc746
@@ -248,7 +265,7 @@ by Indigo Computers
 needs 1.0
 line Make programs of your own
 about Put buttons and pictures in a window, say in a few plain words what they do, and press Run. When you are pleased with it, turn it into a real application for the desktop.
-icon 17
+icon 18
 opens Applications/Tinker
 picture tinker.jpg
 file tinker-1.0.nfapp 248201 5d1d12a8502838bfe7e482cb0e8d9f5469f5986e7344678bd2e06537e8bc57e3
@@ -261,7 +278,7 @@ by Indigo Computers
 needs 1.2
 line This shop
 about Everything made for Ninefold in one place. New games and new versions of what you have appear here by themselves.
-icon 18
+icon 19
 opens Applications/Corner Shop
 file corner-shop-1.1.nfapp 62646 160dc07be2a5cbd21fc325c73acfe30fc8d29c6a600512b977ffeb98301f577e
 * A new shop front, in a street at dusk, and a new icon

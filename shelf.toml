@@ -139,6 +139,15 @@ about = """Pages, pictures, forms, tabs and bookmarks, over secure connections. 
 which makes it quick, quiet and hard to follow about."""
 
 [[item]]
+name = "Paper Round"
+shelf = "Internet"
+icon = "paperround_app"
+picture = "paper-round.jpg"
+line = "The news, delivered"
+about = """Choose the papers and websites you like and read their news on one front page, with pictures, folders and a place for the stories worth keeping.
+It reads RSS and Atom, and needs no account. Edwin brings it over when some comes."""
+
+[[item]]
 name = "Letterbox"
 shelf = "Internet"
 icon = "letterbox_app"
