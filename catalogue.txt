@@ -1,5 +1,5 @@
 Ninefold Shelf 1
-issue 17
+issue 18
 date 24 December 2026
 sheet icons-f3d035ff.png
 
@@ -204,7 +204,7 @@ file party-line-1.0.nfapp 88100 0dad2130d559d86febaed32bea7488f278474c057a03c71d
 * Comes back by itself if the line goes
 
 item Web Browser
-version 1.1
+version 3.1
 shelf Internet
 by Indigo Computers
 needs 1.0
@@ -213,7 +213,7 @@ about Pages, pictures, forms, tabs and bookmarks, over secure connections. It do
 icon 14
 opens Applications/Web Browser
 picture web-browser.jpg
-file web-browser-1.1.nfapp 259335 11a8c24efdbbd043360340c6805cc80db59e0f10a0084f7a23d22bcd82f934c5
+file web-browser-3.1.nfapp 259342 2cc74e85bb253587e1b4d06378da18483dff832994cc7cd8ebfe76ee534e36ec
 * Opens addresses that other programs hand it, such as stories from Paper Round
 
 item Paper Round
