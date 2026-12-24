@@ -3,6 +3,15 @@
 # catalogue.txt from the two. Plain letters only.
 
 [[item]]
+name = "Skirting Board Grand Prix"
+shelf = "Games"
+icon = "skirting_app"
+picture = "skirting-board-grand-prix.jpg"
+line = "Tiny cars, all round the house"
+about = """Race a bus, a tractor, an ice cream van or a cat in a roller skate round the breakfast table, across the homework, under the bed and down the
+garden path. Mind the milk, the marbles and Edwin's paw. A cup to win, ghosts to beat, and two of you can play at one keyboard."""
+
+[[item]]
 name = "Edwin's Night Out"
 shelf = "Games"
 icon = "nightout_app"
