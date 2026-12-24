@@ -1,17 +1,18 @@
 Ninefold Shelf 1
-issue 9
+issue 10
 date 24 December 2026
 sheet icons-c0ee5777.png
 
 item Ninefold
-version 1.3.2
+version 1.3.3
 shelf System
 by Indigo Computers
 needs 1.0
 line The system itself
 about The newest Ninefold. It is fetched like everything else here, and Software Update then installs it as the computer restarts. Your documents and settings are left alone, and the version before is kept.
 icon 0
-file ninefold-1.3.2-update.zip 14687499 0dab0dbf7bbb8ac40d57294e777096a93b4a7695a443d3e17b89bec233793e01
+file ninefold-1.3.3-update.zip 14688218 8ae11ef0da99c910f39ae615b148685d4436090c114762fb968a1d55a3a04770
+* Fixed: folders can have labels, and labelled items keep their colour on the desktop
 * Death Keeps Time 2.2: Midnight at Marrow Hall, a board game to play against Freddie, Inspector Grubb and Mrs. Lawes
 * Fixed: the grey line across Death Keeps Time when somebody spoke, and the voices themselves
 * About This Computer says who made it
