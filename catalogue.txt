@@ -1,5 +1,5 @@
 Ninefold Shelf 1
-issue 13
+issue 14
 date 24 December 2026
 sheet icons-c0ee5777.png
 
@@ -107,17 +107,19 @@ file nimby-1.0.nfapp 182331 42f888c8e1df2202fe560c72ce66fb3e23fdfad7cb5b656449c8
 * The same as comes with Ninefold 1.2: get it again here if you have thrown it away
 
 item Night Fair
-version 1.0
+version 2.0
 shelf Games
 by Indigo Computers
 needs 1.0
-line A pinball table under the coloured lights
-about One table, a fairground after dark. Light the letters, ride the big wheel, and get two balls going for the jackpot. Z and / work the flippers.
+line A 16-bit pinball table under the coloured lights
+about One table, a fairground after dark. Light the letters, ride the big wheel, and get two balls going for the jackpot. Z and / work the flippers. All drawn in 32 colours, as a home computer of 1990 would have.
 icon 7
 opens Applications/Night Fair
 picture night-fair.jpg
-file night-fair-1.0.nfapp 114238 66c023aec4b96bd44a205fe33d325bcfa5cc41a08f37aa0d7bf7932201831bd1
-* The same as comes with Ninefold 1.2: get it again here if you have thrown it away
+file night-fair-2.0.nfapp 124456 470e5e1d36c5bd0205799be3bce6edaf02d09215743ac47809433380d2852732
+* Drawn all over again as a 16-bit home computer had it: 32 colours, a sunset sky, chrome and copper
+* A dot display for the score, bars of light down the sky for a jackpot, and stripes everywhere
+* The table, the rules and your best scores are as they were
 
 item Nine Greens
 version 1.0

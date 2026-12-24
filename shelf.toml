@@ -73,9 +73,9 @@ name = "Night Fair"
 shelf = "Games"
 icon = "nightfair_app"
 picture = "night-fair.jpg"
-line = "A pinball table under the coloured lights"
+line = "A 16-bit pinball table under the coloured lights"
 about = """One table, a fairground after dark. Light the letters, ride the big wheel, and get two balls going for the jackpot.
-Z and / work the flippers."""
+Z and / work the flippers. All drawn in 32 colours, as a home computer of 1990 would have."""
 
 [[item]]
 name = "Nine Greens"
