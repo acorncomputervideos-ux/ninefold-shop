@@ -191,6 +191,16 @@ about = """A library, playlists and search for your MP3s, radio stations from al
 on the whole screen if you like."""
 
 [[item]]
+name = "Death Takes the Sleeper"
+shelf = "Games"
+icon = "sleeper_app"
+picture = "death-takes-the-sleeper.jpg"
+line = "Mr. Tessel's second case: a murder on a night train"
+about = """Hogmanay, 1927. The Night Mail to the Highlands is fast in the snow, there is a dead man in Number Four, and nobody can have got on or off.
+A whole new mystery for Mr. Anatole Tessel, in pixel art, with its own music: twenty-two scenes, sixteen people, one murderer and eight wrong answers. You need not have played the first.
+Mrs. Lawes is at the bar. Edwin is on the train."""
+
+[[item]]
 name = "Tinker"
 shelf = "Applications"
 icon = "tinker_app"

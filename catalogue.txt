@@ -1,7 +1,7 @@
 Ninefold Shelf 1
-issue 23
+issue 24
 date 24 December 2026
-sheet icons-537192c6.png
+sheet icons-164cfece.png
 
 item Skirting Board Grand Prix
 version 1.0
@@ -306,6 +306,22 @@ picture jukebox.jpg
 file jukebox-1.0.nfapp 127960 ecf243c15886a0cf5ffb63dd31edb6f8c3a6e8682bc062aadc3e47757c3dc746
 * The same as comes with Ninefold 1.2: get it again here if you have thrown it away
 
+item Death Takes the Sleeper
+version 1.0
+shelf Games
+by Indigo Computers
+needs 1.4
+line Mr. Tessel's second case: a murder on a night train
+about Hogmanay, 1927. The Night Mail to the Highlands is fast in the snow, there is a dead man in Number Four, and nobody can have got on or off. A whole new mystery for Mr. Anatole Tessel, in pixel art, with its own music: twenty-two scenes, sixteen people, one murderer and eight wrong answers. You need not have played the first. Mrs. Lawes is at the bar. Edwin is on the train.
+icon 21
+opens Applications/Death Takes the Sleeper
+picture death-takes-the-sleeper.jpg
+file death-takes-the-sleeper-1.0.nfapp 4441212 b33f48046df0f8475e36f4ecdc8616f905e9787532181c257c37aa6dc798067f
+* A new mystery for Mr. Anatole Tessel, on a night train fast in the snow
+* Twenty-two scenes, sixteen people, and ten new tunes
+* A notebook that says who is who, and a board with string
+* Eight wrong answers, each with an ending of its own
+
 item Tinker
 version 1.0
 shelf Applications
@@ -313,7 +329,7 @@ by Indigo Computers
 needs 1.0
 line Make programs of your own
 about Put buttons and pictures in a window, say in a few plain words what they do, and press Run. When you are pleased with it, turn it into a real application for the desktop.
-icon 21
+icon 22
 opens Applications/Tinker
 picture tinker.jpg
 file tinker-1.0.nfapp 248201 5d1d12a8502838bfe7e482cb0e8d9f5469f5986e7344678bd2e06537e8bc57e3
@@ -326,7 +342,7 @@ by Indigo Computers
 needs 1.2
 line This shop
 about Everything made for Ninefold in one place. New games and new versions of what you have appear here by themselves.
-icon 22
+icon 23
 opens Applications/Corner Shop
 file corner-shop-1.1.nfapp 62646 160dc07be2a5cbd21fc325c73acfe30fc8d29c6a600512b977ffeb98301f577e
 * A new shop front, in a street at dusk, and a new icon
