@@ -1,0 +1,140 @@
+#pragma once
+/*
+ * Ninefold's own calls for its newer programs (0.81; original;
+ * docs/NATIVE.md): picture files, the desktop picture, what the computer
+ * is doing, and reminders.
+ */
+#include "toolbox/mactypes.h"
+#include "toolbox/nffiles.h"
+#include "toolbox/picture.h"
+
+/* ---- picture files (BMP, JPEG, PNG, GIF) ---- */
+typedef struct NFPictureInfo {
+    int32_t width, height;
+    int16_t frames;                     /* more than one: a moving GIF */
+    int16_t format;                     /* 1 BMP, 2 JPEG, 3 PNG, 4 GIF */
+} NFPictureInfo;
+/* Reads a picture file; a number above 0 to know it by, or an error. It
+ * is let go when the program quits, or by NFClosePicture. */
+int32_t NFOpenPicture(const FSSpec *spec, NFPictureInfo *info);
+void NFClosePicture(int32_t ref);
+int16_t NFPictureDelay(int32_t ref, int16_t frame);     /* milliseconds */
+/* Copies the part (x, y, w, h) of a frame, scaled smoothly, over toW x
+ * toH pixels at `to` (32 bits each, 00 RR GG BB in memory, a row every
+ * `row` pixels). turn: quarter turns clockwise; x, y, w and h are in the
+ * turned picture. */
+OSErr NFCopyPicture(int32_t ref, int16_t frame, int16_t turn, int32_t x, int32_t y, int32_t w, int32_t h,
+                    uint32_t *to, int32_t row, int32_t toW, int32_t toH);
+/* The same from bytes in memory (0.83), as they came from a network: they
+ * are copied if they are still needed. */
+int32_t NFOpenPictureData(const void *data, int32_t len, NFPictureInfo *info);
+/* For drawing a picture again and again (0.83): the part (x, y, w, h) of
+ * the picture as it looks at showW x showH, at `to` as above. The picture
+ * at that size is kept until another one is asked for. */
+OSErr NFShowPicture(int32_t ref, int16_t frame, int32_t showW, int32_t showH, int32_t x, int32_t y, int32_t w, int32_t h,
+                    uint32_t *to, int32_t row);
+/* The same (0.84), but the picture's clear parts let what is at `to`
+ * through, where the calls above make them white. */
+OSErr NFShowPictureOver(int32_t ref, int16_t frame, int32_t showW, int32_t showH, int32_t x, int32_t y, int32_t w, int32_t h,
+                        uint32_t *to, int32_t row);
+bool NFPictureIsClear(int32_t ref);     /* it has clear parts */
+/* The pointer is an hourglass while this program is in front (0.84), as
+ * long as it is on; the program goes on taking events. When a program
+ * takes none for half a second the hourglass shows by itself. */
+void NFSetBusy(bool on);
+bool nfsys_front_busy(void);            /* (the desktop's) */
+/* Writes a PNG file (0.88): w x h pixels, 32 bits each, 00 RR GG BB in
+ * memory, a row every `row` pixels. The file belongs to `creator`. */
+OSErr NFSavePicture(const FSSpec *spec, OSType creator, const uint32_t *px, int32_t row, int32_t w, int32_t h);
+/* The same in memory (0.98): a new handle with the PNG file's bytes, or 0. */
+Handle NFPackPicture(const uint32_t *px, int32_t row, int32_t w, int32_t h);
+OSErr NFUseAsDesktopPicture(const FSSpec *spec);
+
+/* ---- what the computer is doing ---- */
+typedef struct NFSystemStats {
+    int16_t cores;
+    int16_t load[4];                    /* percent of the last second each core was busy */
+    int16_t celsius;                    /* tenths of a degree; 0: not known */
+    int32_t clockMHz;
+    uint32_t memoryKB, memoryFreeKB;    /* the computer's */
+    uint32_t zoneKB, zoneFreeKB;        /* what programs' memory comes from */
+    uint32_t received, sent;            /* network bytes since it started (they wrap round) */
+    uint32_t seconds;                   /* since it started */
+} NFSystemStats;
+void NFGetSystemStats(NFSystemStats *s);
+
+typedef struct NFTaskStats {
+    char name[32];
+    bool application;                   /* else a thread of the system */
+    int16_t process;                    /* an application's number, for NFBringToFront */
+    uint32_t milliseconds;              /* of processor time so far */
+    uint32_t memoryKB;                  /* applications */
+} NFTaskStats;
+int16_t NFGetTasks(NFTaskStats *tasks, int16_t max);    /* how many */
+void NFBringToFront(int16_t process);
+OSErr NFAskToQuit(int16_t process);     /* as Quit in its File menu */
+OSErr NFForceQuit(int16_t process);     /* without asking: what it had not saved is lost */
+bool NFNotResponding(int16_t process);
+
+/* ---- the mouse's wheel (1.0) ---- */
+/* How many notches it has turned since the last call, over a window of
+ * this program: above 0 towards the hand, down the page. The first call
+ * says that the program knows wheels; WaitNextEvent then returns a null
+ * event early when there is something to take. Without it, the wheel
+ * works the arrows of the window's scroll bar. */
+int16_t NFTakeWheel(uint32_t *window);
+
+/* The program's own file (1.0). */
+OSErr NFMyFile(FSSpec *spec);
+/* The Finder opens it, as a double-click would (1.0). */
+OSErr NFOpenInFinder(const FSSpec *spec);
+/* Which Ninefold this is, as "1.2" (1.2). */
+void NFSystemVersion(char version[16]);
+
+/* ---- packages: one program, to install or remove (1.0; docs/INSTALLER.md) ---- */
+typedef struct NFPackageInfo {
+    char name[64], version[16], by[64], needs[16];
+    char have[16];                      /* the version of it that is installed, or "" */
+    char opens[200];                    /* its program, from the top of the start-up disk */
+    char notes[1200];                   /* what is new: lines */
+    int32_t kb, files;
+} NFPackageInfo;
+/* note: 160 characters for what is wrong, in words, or "". */
+OSErr NFPackageLook(const FSSpec *spec, NFPackageInfo *info, char *note);
+OSErr NFPackageInstalled(int16_t index, NFPackageInfo *info);   /* 0 on; fnfErr: no more */
+OSErr NFPackageInstall(const FSSpec *spec);     /* starts; fBsyErr: another is being installed */
+bool NFPackageStatus(int32_t *doneKB, int32_t *totalKB, OSErr *result, char *note);     /* true while it goes on */
+OSErr NFPackageRemove(const char *name, char *note);
+
+/* ---- reminders ---- */
+/* The Calendar file (ninefold/Preferences/Calendar, see agenda.h) has
+ * changed: the Finder reads it again. */
+void NFRemindersChanged(void);
+
+/* ---- .zip archives ---- */
+typedef struct NFUnzipInfo {
+    int32_t doneKB, totalKB, files, failed;
+    char made[80];                      /* the folder or file it became, beside the archive */
+    char note[120];                     /* when it is over: what went wrong, or "" */
+} NFUnzipInfo;
+OSErr NFUnzip(const FSSpec *spec);      /* starts; fBsyErr: another is being unpacked */
+bool NFUnzipStatus(NFUnzipInfo *info);  /* true while it goes on */
+void NFUnzipStop(void);
+
+/* ---- printing (0.95) ---- */
+/* Each page is a picture (OpenPicture to ClosePicture) of the whole sheet,
+ * whose size is in points, 72 to the inch. NFPrintClose makes the PDF
+ * file, in Printouts; fileName, a Str63 or NULL, is what it is called.
+ * Without a title what was printed so far is thrown away. */
+OSErr NFPrintOpen(int16_t paperW, int16_t paperH);      /* fBsyErr: another program is printing */
+OSErr NFPrintPage(PicHandle page);
+OSErr NFPrintClose(const uint8_t *title, uint8_t *fileName);
+
+/* ---- the clock ---- */
+bool NFClock24(void);
+uint32_t NFClockNow(void);              /* local time, seconds since 1 January 1904 */
+int64_t NFClockUTC(void);               /* 0.89: UTC, seconds since 1970, from a time server; 0: not asked yet (a secure connection asks) */
+
+/* ---- native ---- */
+void nfsys_owner_ended(int process);    /* its pictures are let go */
+bool reminders_due(char *text, int cap);        /* the Finder, each second: a reminder to show */
