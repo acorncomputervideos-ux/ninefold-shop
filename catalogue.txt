@@ -1,5 +1,5 @@
 Ninefold Shelf 1
-issue 45
+issue 46
 date 24 December 2026
 sheet icons-164cfece.png
 
@@ -32,18 +32,19 @@ file edwin-s-night-out-1.1.nfapp 2206008 489dc058711862f78136c8ef718b459702ee2d1
 * A new Window menu: as big as fits, or the usual size again
 
 item Ninefold
-version 1.6
+version 1.7
 shelf System
 by Indigo Computers
 needs 1.0
 line The system itself
 about The newest Ninefold. It is fetched like everything else here, and Software Update then installs it as the computer restarts. Your documents and settings are left alone, and the version before is kept.
 icon 2
-file ninefold-1.6-update.zip 26130534 2343af13e2a4bb7108cdd118e974615d18f5f836e56fb7faeac03a62b7a41542
-* Drag the corner of a window to make it another size: nearly every program can now, and the box beside the title fills the screen
-* Games on the whole screen: Command-F, or the new Window menu. Move the pointer to the very top for the menus
-* In Patience, Send Cards Home is now Command-E
-* From 1.5: Christmas, snow on your windows and Edwin's hat, each December
+file ninefold-1.7-update.zip 26271079 f2639c7d5d76036fcce6c7bc7749d6ae205aba8a13b1a78278ef3cb63c27c1cb
+* Bluetooth: Ninefold's sound on wireless headphones and speakers. Choose Bluetooth in the Apple menu; the first time it fetches the chip's firmware
+* Their volume buttons work, and they are remembered for the next time
+* Game controllers: plug in an Xbox, PlayStation or ordinary USB one and play. Controllers, in the Apple menu, changes what each button does
+* Flipside, a new program for Soulseek: search, fetch, and share only what you choose
+* From 1.6: drag a window's corner to make it another size, and Command-F for games on the whole screen
 
 item Death Keeps Time
 version 4.1
