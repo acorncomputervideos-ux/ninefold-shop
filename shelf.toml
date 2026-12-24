@@ -121,6 +121,15 @@ line = "The card game that ate the office"
 about = """Seven columns, four aces, and a tidy green table. Undo as much as you like, and see what happens when you win."""
 
 [[item]]
+name = "Knick-Knacks"
+shelf = "Applications"
+icon = "knickknacks_app"
+picture = "knick-knacks.jpg"
+line = "Three toys for your desk"
+about = """A lava lamp in five colours, a snow globe to pick up and shake, and five steel balls that clack.
+Dim the lights, wind the key for a carol, and get no work done."""
+
+[[item]]
 name = "Party Line"
 shelf = "Internet"
 icon = "partyline_app"
