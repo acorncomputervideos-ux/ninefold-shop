@@ -1,5 +1,5 @@
 Ninefold Shelf 1
-issue 18
+issue 20
 date 24 December 2026
 sheet icons-f3d035ff.png
 
@@ -18,21 +18,21 @@ file ninefold-1.4-update.zip 14703485 795b535a976394df44c3a71e5d5b28c194ba311060
 * From 1.3: Glass, a smooth new look, in Appearance (Apple menu)
 
 item Death Keeps Time
-version 3.0
+version 4.0
 shelf Games
 by Indigo Computers
 needs 1.0
 line A murder mystery in the London of the 1920s
-about London, a foggy night in 1926. Sir Hector Marchbanks has been shot in a locked study, and a broken clock says when. Mr. Anatole Tessel does not believe the clock. Point and click, in proper pixel art, with music: 29 places, thirty people, one murderer. And in the box on the shelf, a board game with a different murderer every time. New: twelve short cases, an album of cigarette cards, cuttings and records to fill, who is who in the notebook, and a cat to stroke.
+about London, a foggy night in 1926. Sir Hector Marchbanks has been shot in a locked study, and a broken clock says when. Mr. Anatole Tessel does not believe the clock. Point and click, in proper pixel art, with music: 29 places, thirty people, one murderer. And in the box on the shelf, a board game with a different murderer every time. New: the same pixel art in much better light, and a tidier panel in lacquer and brass. Twelve short cases, an album of cigarette cards, cuttings and records to fill, who is who in the notebook, and a cat to stroke.
 icon 1
 opens Applications/Death Keeps Time
 picture death-keeps-time.jpg
-file death-keeps-time-3.0.nfapp 4540694 1789e19e6260a22a7c3628e2d62f9ee6fb55c9adee40b9ae2825582a5e74f7c9
-* The Short Cases: twelve small matters, a few minutes each. Who is telling the story that cannot be true?
-* The Album: 24 hidden cigarette cards, twenty press cuttings, and the ten tunes on a gramophone
-* Who is who in the notebook, and What Has Been Said (press R) to read any of it again
-* Edwin the cat has business of his own about London. He may be stroked
-* The murder is as it was, and saved cases go on as before
+file death-keeps-time-4.0.nfapp 4538193 f4e41e13cc859eb95884a4ca1b3156e2fa036671adb00a57590fec12f5c3fd1a
+* People are lit by the lamps and fires of the room they stand in
+* Polished floors and wet streets reflect
+* A new panel in lacquer and brass, with pictures for the verbs
+* Speech is easy to read over any room
+* Proper buttons, new cards and frames; saved games go on
 
 item Green Baize
 version 1.0
@@ -61,21 +61,21 @@ file corner-pocket-1.0.nfapp 92224 57a6080afaeef58275fe54484425dee4e9a976dba2f0f
 * The first: eight ball and nine ball
 
 item Dunfermline Manager
-version 3.0
+version 4.0
 shelf Games
 by Indigo Computers
 needs 1.0
 line Football management, season 1996-97
-about Run Dunfermline, or any of 153 other clubs in the English and Scottish leagues. Buy, sell, pick the team, choose the tactics and watch the match being played, all in 256 colours, as it should be. Answer the papers, take a challenge, mind the weather, and keep your promises.
+about Run Dunfermline, or any of 153 other clubs in the English and Scottish leagues. Buy, sell, pick the team, choose the tactics and watch the match being played, all in 256 colours, as it should be. New: a bigger, better match with a proper stand behind it, and every page tidied. Answer the papers, take a challenge, mind the weather, and keep your promises.
 icon 4
 opens Applications/Dunfermline Manager
 picture dunfermline-manager.jpg
-file dunfermline-manager-3.0.nfapp 472920 fd6818288b4ab1f7e5e2db5f4db3de95c73c760d7b1b8fba05edcacf5e6d8606
-* The Office: your assistant's advice, friendlies to arrange, a holiday, records, medals and the next opponents
-* The papers ask questions, and print what you say
-* Seven challenges, from twelve points behind to nights in Europe
-* Weather that matters: rain, wind, snow, fog and heat, on the pitch and in the commentary
-* Derbies, internationals, loans for your boys, and a word with any player
+file dunfermline-manager-4.0.nfapp 505278 9648767dd862560c1fb17bef2d5c597fd95820448d69b73ab6912f4833cac039
+* The match: a taller view, a two-tier stand, better players, light and shadow
+* A tidy menu in four groups, with a picture for each page
+* The news is a newspaper, with photographs
+* A proper pitch and numbered shirts on the team page
+* The ground drawn in perspective; coloured tags and tiles in every list
 
 item Ninefold Doom
 version 1.0
