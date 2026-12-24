@@ -22,6 +22,24 @@ about = """London, a foggy night in 1926. Sir Hector Marchbanks has been shot in
 Mr. Anatole Tessel does not believe the clock. Point and click, in proper pixel art, with music: 29 places, thirty people, one murderer."""
 
 [[item]]
+name = "Green Baize"
+shelf = "Games"
+icon = "baize_app"
+picture = "green-baize.jpg"
+line = "Snooker and pool in three dimensions"
+about = """Get down behind the cue, walk round the table, or see it all from above. Snooker, six reds, eight ball and nine ball
+against six people, from Doris (here for the sherry) to the Professor, or a friend. With spin, and every stroke to see again."""
+
+[[item]]
+name = "Corner Pocket"
+shelf = "Games"
+icon = "pocket_app"
+picture = "corner-pocket.jpg"
+line = "Pool, seen from above"
+about = """Eight ball and nine ball in a hall that never shuts. Aim, pull back, put some spin on it, and let go.
+Six people to beat, a friend to take turns with, or the table to yourself, where a stroke can be taken back."""
+
+[[item]]
 name = "Dunfermline Manager"
 shelf = "Games"
 icon = "dunfermline_app"
