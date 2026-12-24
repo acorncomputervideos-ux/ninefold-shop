@@ -1,7 +1,7 @@
 Ninefold Shelf 1
-issue 3
+issue 4
 date 24 December 2026
-sheet icons-030e993a.png
+sheet icons-0255f11b.png
 
 item Ninefold
 version 1.2.1
@@ -11,8 +11,8 @@ needs 1.0
 line The system itself
 about The newest Ninefold. It is fetched like everything else here, and Software Update then installs it as the computer restarts. Your documents and settings are left alone, and the version before is kept.
 icon 0
-file ninefold-1.2.1-update.zip 14150504 77b0016ca55e87c311e5e6ef292a4a10ec7fadf0148e213a72d26589030e4b32
-* Corner Shop reads its shelf from its new home
+file ninefold-1.2.1-update.zip 14168636 c68131fb4e66b431f1161d8c30ae72d81664ee53a98a595b6acb8a8cb2a1a07a
+* Corner Shop has a new shop front, and reads its shelf from its new home
 
 item Death Keeps Time
 version 2.1
@@ -53,7 +53,7 @@ about The real engine, which its makers gave away as free software, with Freedoo
 icon 3
 opens Applications/Ninefold Doom
 picture ninefold-doom.jpg
-file ninefold-doom-1.0.nfapp 22190143 e8246bb8cf775f8bd03e7835e532e6d770f2d2ed00ab48ad5bfc8ed3e10a9fb0
+file ninefold-doom-1.0.nfapp 22190417 2df9c2b8bb3a1dc95528eb84249450ad853960fa5a014754468b2d86f0bd3a0e
 * Doom, on Ninefold: the real engine, which its makers gave away as free software
 * With Freedoom, a whole game of its own by other people: two parts, 68 levels
 * Or bring your own DOOM.WAD or DOOM2.WAD
@@ -227,5 +227,6 @@ line This shop
 about Everything made for Ninefold in one place. New games and new versions of what you have appear here by themselves.
 icon 16
 opens Applications/Corner Shop
-file corner-shop-1.1.nfapp 44488 7ab39664274573da3a3cc421726d7f5e66ecf3de3418b692714c14ffafeb7c4d
+file corner-shop-1.1.nfapp 62646 160dc07be2a5cbd21fc325c73acfe30fc8d29c6a600512b977ffeb98301f577e
+* A new shop front, in a street at dusk, and a new icon
 * The shelf has moved to a project of its own: this version looks there
