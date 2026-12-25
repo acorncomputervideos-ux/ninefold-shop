@@ -205,7 +205,7 @@ name = "Quiz Night"
 shelf = "Games"
 icon = "quiznight_app"
 picture = "quiz-night.jpg"
-line = "A general knowledge quiz round a board, for two to four"
+line = "A general knowledge quiz round a board, for two to four — in 16/32-bit colours"
 about = """Roll the die, choose your way round the board and answer. Win a badge for each of the six sorts of question, then get one last one right.
 Five hundred and fifty questions, buzzers for everybody, and computer players (easy, clever or genius) for any empty chair.
 Mind the squares with a paw on. Edwin does as he likes."""

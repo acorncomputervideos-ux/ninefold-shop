@@ -1,5 +1,5 @@
 Ninefold Shelf 1
-issue 51
+issue 52
 date 25 December 2026
 sheet icons-f38c2cb6.png
 
@@ -314,7 +314,7 @@ file death-takes-the-sleeper-1.1.nfapp 4448287 8ffe1c500d576916bf530387394497902
 * The music no longer ticks
 
 item Quiz Night
-version 1.1
+version 1.2
 shelf Games
 by Indigo Computers
 needs 1.0
@@ -323,8 +323,9 @@ about Roll the die, choose your way round the board and answer. Win a badge for 
 icon 22
 opens Applications/Quiz Night
 picture quiz-night.jpg
-file quiz-night-1.1.nfapp 148785 36d036964f3970c829a28393fb55c37d2c2a6084675fc7af7b46401ebcd929f0
-* 250 very hard questions added: five hundred and fifty in all
+file quiz-night-1.2.nfapp 148771 a6a714d619cbe3f2cc568b4cad4e66218f22aed64118e07020d6765a7b5c8962
+* 16/32-bit colours: same game, same five hundred and fifty questions
+* From 1.1: 250 very hard questions added
 * From 1.0: two to four players, people or not
 
 item Tinker
