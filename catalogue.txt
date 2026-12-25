@@ -1,5 +1,5 @@
 Ninefold Shelf 1
-issue 50
+issue 51
 date 25 December 2026
 sheet icons-f38c2cb6.png
 
@@ -314,17 +314,18 @@ file death-takes-the-sleeper-1.1.nfapp 4448287 8ffe1c500d576916bf530387394497902
 * The music no longer ticks
 
 item Quiz Night
-version 1.0
+version 1.1
 shelf Games
 by Indigo Computers
 needs 1.0
 line A general knowledge quiz round a board, for two to four
-about Roll the die, choose your way round the board and answer. Win a badge for each of the six sorts of question, then get one last one right. Three hundred questions, buzzers for everybody, and computer players (easy, clever or genius) for any empty chair. Mind the squares with a paw on. Edwin does as he likes.
+about Roll the die, choose your way round the board and answer. Win a badge for each of the six sorts of question, then get one last one right. Five hundred and fifty questions, buzzers for everybody, and computer players (easy, clever or genius) for any empty chair. Mind the squares with a paw on. Edwin does as he likes.
 icon 22
 opens Applications/Quiz Night
 picture quiz-night.jpg
-file quiz-night-1.0.nfapp 137009 77b83bb61ec2abb6358692d4fa13b352865b9d283d17cfce72db9bc51f19b84e
-* The first version: three hundred questions, two to four players, people or not
+file quiz-night-1.1.nfapp 148785 36d036964f3970c829a28393fb55c37d2c2a6084675fc7af7b46401ebcd929f0
+* 250 very hard questions added: five hundred and fifty in all
+* From 1.0: two to four players, people or not
 
 item Tinker
 version 1.1
