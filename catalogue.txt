@@ -1,5 +1,5 @@
 Ninefold Shelf 1
-issue 47
+issue 48
 date 25 December 2026
 sheet icons-164cfece.png
 
@@ -32,19 +32,19 @@ file edwin-s-night-out-1.1.nfapp 2206008 489dc058711862f78136c8ef718b459702ee2d1
 * A new Window menu: as big as fits, or the usual size again
 
 item Ninefold
-version 1.7.1
+version 1.7.2
 shelf System
 by Indigo Computers
 needs 1.0
 line The system itself
 about The newest Ninefold. It is fetched like everything else here, and Software Update then installs it as the computer restarts. Your documents and settings are left alone, and the version before is kept.
 icon 2
-file ninefold-1.7.1-update.zip 26272111 214f4e0dd979d2cf8afc4978875524542fb1c11da515bf92f056d0c19d5eda50
-* Wireless mice and keyboards: the pointer keeps up, even while the screen is busy, and a bad signal no longer stops them
+file ninefold-1.7.2-update.zip 26276252 798d53a9c3f6fd79928d6f001073091a0d0f1f640466968350e4a1ec9f3c972a
+* Desktop Settings, in the Apple menu, has a Refresh rate: choose 60 Hz for a 4K television that is only sent 30 pictures a second
+* A new rate is tried first. If there is no picture, wait: Ninefold goes back to the old one by itself
+* From 1.7.1: wireless mice and keyboards: the pointer keeps up, even while the screen is busy, and a bad signal no longer stops them
 * From 1.7: Bluetooth: Ninefold's sound on wireless headphones and speakers. Choose Bluetooth in the Apple menu; the first time it fetches the chip's firmware
 * Their volume buttons work, and they are remembered for the next time
-* Game controllers: plug in an Xbox, PlayStation or ordinary USB one and play. Controllers, in the Apple menu, changes what each button does
-* Flipside, a new program for Soulseek: search, fetch, and share only what you choose
 
 item Death Keeps Time
 version 4.1
