@@ -1,7 +1,7 @@
 Ninefold Shelf 1
-issue 49
+issue 50
 date 25 December 2026
-sheet icons-164cfece.png
+sheet icons-f38c2cb6.png
 
 item Skirting Board Grand Prix
 version 1.1
@@ -313,6 +313,19 @@ file death-takes-the-sleeper-1.1.nfapp 4448287 8ffe1c500d576916bf530387394497902
 * Drag the corner of the window and the picture grows with it
 * The music no longer ticks
 
+item Quiz Night
+version 1.0
+shelf Games
+by Indigo Computers
+needs 1.0
+line A general knowledge quiz round a board, for two to four
+about Roll the die, choose your way round the board and answer. Win a badge for each of the six sorts of question, then get one last one right. Three hundred questions, buzzers for everybody, and computer players (easy, clever or genius) for any empty chair. Mind the squares with a paw on. Edwin does as he likes.
+icon 22
+opens Applications/Quiz Night
+picture quiz-night.jpg
+file quiz-night-1.0.nfapp 137009 77b83bb61ec2abb6358692d4fa13b352865b9d283d17cfce72db9bc51f19b84e
+* The first version: three hundred questions, two to four players, people or not
+
 item Tinker
 version 1.1
 shelf Applications
@@ -320,7 +333,7 @@ by Indigo Computers
 needs 1.0
 line Make programs of your own
 about Put buttons and pictures in a window, say in a few plain words what they do, and press Run. When you are pleased with it, turn it into a real application for the desktop.
-icon 22
+icon 23
 opens Applications/Tinker
 picture tinker.jpg
 file tinker-1.1.nfapp 256524 51738c49cdedd48fda2dbdaaff8f1b11eb6884391de92cdac2faa866bb3ad3fa
@@ -334,7 +347,7 @@ by Indigo Computers
 needs 1.2
 line This shop
 about Everything made for Ninefold in one place. New games and new versions of what you have appear here by themselves.
-icon 23
+icon 24
 opens Applications/Corner Shop
 file corner-shop-1.2.nfapp 67436 6fcb30df516306945337be76ae8222f9d3812e4d7fdcb427a1a0f8795958caf8
 * Drag the corner of the window to any size, and everything in it finds its new place

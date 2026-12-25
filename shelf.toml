@@ -201,6 +201,16 @@ A whole new mystery for Mr. Anatole Tessel, in pixel art, with its own music: tw
 Mrs. Lawes is at the bar. Edwin is on the train."""
 
 [[item]]
+name = "Quiz Night"
+shelf = "Games"
+icon = "quiznight_app"
+picture = "quiz-night.jpg"
+line = "A general knowledge quiz round a board, for two to four"
+about = """Roll the die, choose your way round the board and answer. Win a badge for each of the six sorts of question, then get one last one right.
+Three hundred questions, buzzers for everybody, and computer players (easy, clever or genius) for any empty chair.
+Mind the squares with a paw on. Edwin does as he likes."""
+
+[[item]]
 name = "Tinker"
 shelf = "Applications"
 icon = "tinker_app"
