@@ -1,5 +1,5 @@
 Ninefold Shelf 1
-issue 52
+issue 53
 date 28 December 2026
 sheet icons-f38c2cb6.png
 
@@ -319,13 +319,13 @@ shelf Games
 by Indigo Computers
 needs 1.0
 line A general knowledge quiz round a board, for two to four
-about Roll the die, choose your way round the board and answer. Win a badge for each of the six sorts of question, then get one last one right. All new in 2.0: a pixel art pub with four regulars, as the sixteen bit computers would have had it, and more than eleven hundred questions. Buzzers for everybody, and computer players (easy, clever or genius) for any empty chair. Mind the squares with a paw on. Edwin does as he likes.
+about Roll the die, choose your way round the board and answer. Win a badge for each of the six sorts of question, then get one last one right. All new in 2.0: a pixel art pub with four regulars, as the sixteen bit computers would have had it, and nearly fourteen hundred questions, the 250 very hard ones among them. Buzzers for everybody, and computer players (easy, clever or genius) for any empty chair. Mind the squares with a paw on. Edwin does as he likes.
 icon 22
 opens Applications/Quiz Night
 picture quiz-night.jpg
-file quiz-night-2.0.nfapp 199844 0923f08d01b5d3f430b66c47b4b28a30331a630f6eaac6d42792df565a86b108
+file quiz-night-2.0.nfapp 210743 90c273e76813d3f8f87c34c338c4c5e6125ede00af5f82542035e54ebecb6e84
 * A whole new look: a pub in sixteen bit pixel art, with four regulars who think, cheer and despair
-* More than eleven hundred questions, up from three hundred
+* Nearly fourteen hundred questions, the 250 very hard ones among them
 * A party for the winner
 
 item Tinker

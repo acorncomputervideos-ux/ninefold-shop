@@ -207,7 +207,7 @@ icon = "quiznight_app"
 picture = "quiz-night.jpg"
 line = "A general knowledge quiz round a board, for two to four"
 about = """Roll the die, choose your way round the board and answer. Win a badge for each of the six sorts of question, then get one last one right.
-All new in 2.0: a pixel art pub with four regulars, as the sixteen bit computers would have had it, and more than eleven hundred questions. Buzzers for everybody, and computer players (easy, clever or genius) for any empty chair.
+All new in 2.0: a pixel art pub with four regulars, as the sixteen bit computers would have had it, and nearly fourteen hundred questions, the 250 very hard ones among them. Buzzers for everybody, and computer players (easy, clever or genius) for any empty chair.
 Mind the squares with a paw on. Edwin does as he likes."""
 
 [[item]]
