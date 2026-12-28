@@ -1,6 +1,6 @@
 Ninefold Shelf 1
 issue 52
-date 25 December 2026
+date 28 December 2026
 sheet icons-f38c2cb6.png
 
 item Skirting Board Grand Prix
@@ -32,19 +32,19 @@ file edwin-s-night-out-1.1.nfapp 2206008 489dc058711862f78136c8ef718b459702ee2d1
 * A new Window menu: as big as fits, or the usual size again
 
 item Ninefold
-version 1.7.3
+version 1.8
 shelf System
 by Indigo Computers
 needs 1.0
 line The system itself
 about The newest Ninefold. It is fetched like everything else here, and Software Update then installs it as the computer restarts. Your documents and settings are left alone, and the version before is kept.
 icon 2
-file ninefold-1.7.3-update.zip 26280558 d43d1e316b91281207b8bf8035eb140078b71f52a3935f812b86bae066275373
-* Desktop Settings has a new Screen size, 1280 x 720 (720p): bigger letters and pictures on a television
-* Programs taller than the screen open at a size that fits
-* From 1.7.2: Desktop Settings, in the Apple menu, has a Refresh rate: choose 60 Hz for a 4K television that is only sent 30 pictures a second
-* A new rate is tried first. If there is no picture, wait: Ninefold goes back to the old one by itself
-* From 1.7.1: wireless mice and keyboards: the pointer keeps up, even while the screen is busy, and a bad signal no longer stops them
+file ninefold-1.8-update.zip 26636328 d5277ea9ebc4a4dde9632d55483fcc906a48db64f7dce557b7bdc05cd35bd20d
+* A clock on the desktop with the weather and the time in three cities. Click it to choose them, drag it anywhere
+* Appearance has everything about looks in one window: themes, small pictures of all the desktop pictures, fonts and more
+* Windows open, close and roll up smoothly, and the Bin leaps for joy when it is emptied
+* Find shows a list of all it found, to open or to show in its folder
+* A chime when Ninefold starts, and six new alert sounds, an owl among them: Sound, in the Apple menu
 
 item Death Keeps Time
 version 4.1
@@ -314,19 +314,19 @@ file death-takes-the-sleeper-1.1.nfapp 4448287 8ffe1c500d576916bf530387394497902
 * The music no longer ticks
 
 item Quiz Night
-version 1.2
+version 2.0
 shelf Games
 by Indigo Computers
 needs 1.0
 line A general knowledge quiz round a board, for two to four
-about Roll the die, choose your way round the board and answer. Win a badge for each of the six sorts of question, then get one last one right. Five hundred and fifty questions, buzzers for everybody, and computer players (easy, clever or genius) for any empty chair. Mind the squares with a paw on. Edwin does as he likes.
+about Roll the die, choose your way round the board and answer. Win a badge for each of the six sorts of question, then get one last one right. All new in 2.0: a pixel art pub with four regulars, as the sixteen bit computers would have had it, and more than eleven hundred questions. Buzzers for everybody, and computer players (easy, clever or genius) for any empty chair. Mind the squares with a paw on. Edwin does as he likes.
 icon 22
 opens Applications/Quiz Night
 picture quiz-night.jpg
-file quiz-night-1.2.nfapp 148771 a6a714d619cbe3f2cc568b4cad4e66218f22aed64118e07020d6765a7b5c8962
-* 16/32-bit colours: same game, same five hundred and fifty questions
-* From 1.1: 250 very hard questions added
-* From 1.0: two to four players, people or not
+file quiz-night-2.0.nfapp 199844 0923f08d01b5d3f430b66c47b4b28a30331a630f6eaac6d42792df565a86b108
+* A whole new look: a pub in sixteen bit pixel art, with four regulars who think, cheer and despair
+* More than eleven hundred questions, up from three hundred
+* A party for the winner
 
 item Tinker
 version 1.1
