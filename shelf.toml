@@ -201,6 +201,16 @@ A whole new mystery for Mr. Anatole Tessel, in pixel art, with its own music: tw
 Mrs. Lawes is at the bar. Edwin is on the train."""
 
 [[item]]
+name = "Engaged Tone"
+shelf = "Games"
+icon = "engaged_app"
+picture = "engaged-tone.jpg"
+line = "The internet of 1997, by telephone"
+about = """Click Connect. Listen to the modem scream. Wait for a picture of a cat to come down the wire, a bit at a time, at four pence a minute.
+Visit Edwin's home page, the Dancing Gerbils and a man who has seen a lorry. Ask Gladys anything. Chat in the Front Room. Fetch a file, and see how far you get before somebody wants the phone.
+All of it is pretend: it never goes near your network. The telephone bill is pretend too, but it will still give you a turn."""
+
+[[item]]
 name = "Slime and Punishment"
 shelf = "Games"
 icon = "slime_app"

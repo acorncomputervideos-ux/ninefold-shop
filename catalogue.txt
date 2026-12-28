@@ -1,7 +1,7 @@
 Ninefold Shelf 1
-issue 55
+issue 56
 date 28 December 2026
-sheet icons-d217219d.png
+sheet icons-30293cdb.png
 
 item Skirting Board Grand Prix
 version 1.1
@@ -313,6 +313,21 @@ file death-takes-the-sleeper-1.1.nfapp 4448287 8ffe1c500d576916bf530387394497902
 * Drag the corner of the window and the picture grows with it
 * The music no longer ticks
 
+item Engaged Tone
+version 1.0
+shelf Games
+by Indigo Computers
+needs 1.0
+line The internet of 1997, by telephone
+about Click Connect. Listen to the modem scream. Wait for a picture of a cat to come down the wire, a bit at a time, at four pence a minute. Visit Edwin's home page, the Dancing Gerbils and a man who has seen a lorry. Ask Gladys anything. Chat in the Front Room. Fetch a file, and see how far you get before somebody wants the phone. All of it is pretend: it never goes near your network. The telephone bill is pretend too, but it will still give you a turn.
+icon 22
+opens Applications/Engaged Tone
+picture engaged-tone.jpg
+file engaged-tone-1.0.nfapp 529706 e17cb1505164f97a8ebe8d21ec2dc8bff923e4abb502f0f929d541615469640d
+* Dial up PigeonNet: a tone, a number, an engaged tone, a scream
+* A dozen pages that take their time, a chat room, pop-ups that breed
+* A telephone bill
+
 item Slime and Punishment
 version 1.0
 shelf Games
@@ -320,7 +335,7 @@ by Indigo Computers
 needs 1.0
 line Snails with sprouts, eggs and no hard feelings
 about Two to four teams of snails take turns to lob dreadful things over a garden that falls to bits. Mind the wind, and stay out of the water. Fourteen weapons, five places to ruin, and computer players who are easy, clever or crafty. Play with friends at one keyboard or with a controller. The last team standing wins. The others get a very small gravestone.
-icon 22
+icon 23
 opens Applications/Slime and Punishment
 picture slime-and-punishment.jpg
 file slime-and-punishment-1.0.nfapp 1107707 e56c28b7564b66da85b0c0b3ce09b7776ca61a1f1dbc3a1a6747a4e5ace31769
@@ -335,7 +350,7 @@ by Indigo Computers
 needs 1.0
 line Tennis for one or two, and a cat
 about Proper tennis with proper scoring: drive, slice, lob and smash on five courts, from the lawn to a rooftop at night. Eight players, each with a way of their own, for two people (a controller each, or one keyboard) or for you against the computer. Win seven matches and the Strawberry Cup is yours. Edwin is in the final. He has never been known to let anybody win.
-icon 23
+icon 24
 opens Applications/New Balls Please
 picture new-balls-please.jpg
 file new-balls-please-1.0.nfapp 1036152 362fbde80f5e70e7885f1bccbf6eaec3771ad5e212d8c04315f2b62f75511ed8
@@ -350,7 +365,7 @@ by Indigo Computers
 needs 1.0
 line A general knowledge quiz round a board, for two to four
 about Roll the die, choose your way round the board and answer. Win a badge for each of the six sorts of question, then get one last one right. All new in 2.0: a pixel art pub with four regulars, as the sixteen bit computers would have had it, and nearly fourteen hundred questions, the 250 very hard ones among them. Buzzers for everybody, and computer players (easy, clever or genius) for any empty chair. Mind the squares with a paw on. Edwin does as he likes.
-icon 24
+icon 25
 opens Applications/Quiz Night
 picture quiz-night.jpg
 file quiz-night-2.0.nfapp 210743 90c273e76813d3f8f87c34c338c4c5e6125ede00af5f82542035e54ebecb6e84
@@ -365,7 +380,7 @@ by Indigo Computers
 needs 1.0
 line Make programs of your own
 about Put buttons and pictures in a window, say in a few plain words what they do, and press Run. When you are pleased with it, turn it into a real application for the desktop.
-icon 25
+icon 26
 opens Applications/Tinker
 picture tinker.jpg
 file tinker-1.1.nfapp 256524 51738c49cdedd48fda2dbdaaff8f1b11eb6884391de92cdac2faa866bb3ad3fa
@@ -379,7 +394,7 @@ by Indigo Computers
 needs 1.2
 line This shop
 about Everything made for Ninefold in one place. New games and new versions of what you have appear here by themselves.
-icon 26
+icon 27
 opens Applications/Corner Shop
 file corner-shop-1.2.nfapp 67436 6fcb30df516306945337be76ae8222f9d3812e4d7fdcb427a1a0f8795958caf8
 * Drag the corner of the window to any size, and everything in it finds its new place
