@@ -201,6 +201,26 @@ A whole new mystery for Mr. Anatole Tessel, in pixel art, with its own music: tw
 Mrs. Lawes is at the bar. Edwin is on the train."""
 
 [[item]]
+name = "Slime and Punishment"
+shelf = "Games"
+icon = "slime_app"
+picture = "slime-and-punishment.jpg"
+line = "Snails with sprouts, eggs and no hard feelings"
+about = """Two to four teams of snails take turns to lob dreadful things over a garden that falls to bits. Mind the wind, and stay out of the water.
+Fourteen weapons, five places to ruin, and computer players who are easy, clever or crafty. Play with friends at one keyboard or with a controller.
+The last team standing wins. The others get a very small gravestone."""
+
+[[item]]
+name = "New Balls Please"
+shelf = "Games"
+icon = "tennis_app"
+picture = "new-balls-please.jpg"
+line = "Tennis for one or two, and a cat"
+about = """Proper tennis with proper scoring: drive, slice, lob and smash on five courts, from the lawn to a rooftop at night.
+Eight players, each with a way of their own, for two people (a controller each, or one keyboard) or for you against the computer. Win seven matches and the Strawberry Cup is yours.
+Edwin is in the final. He has never been known to let anybody win."""
+
+[[item]]
 name = "Quiz Night"
 shelf = "Games"
 icon = "quiznight_app"

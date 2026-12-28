@@ -1,7 +1,7 @@
 Ninefold Shelf 1
-issue 54
+issue 55
 date 28 December 2026
-sheet icons-f38c2cb6.png
+sheet icons-d217219d.png
 
 item Skirting Board Grand Prix
 version 1.1
@@ -32,19 +32,19 @@ file edwin-s-night-out-1.1.nfapp 2206008 489dc058711862f78136c8ef718b459702ee2d1
 * A new Window menu: as big as fits, or the usual size again
 
 item Ninefold
-version 1.8
+version 1.8.1
 shelf System
 by Indigo Computers
 needs 1.0
 line The system itself
 about The newest Ninefold. It is fetched like everything else here, and Software Update then installs it as the computer restarts. Your documents and settings are left alone, and the version before is kept.
 icon 2
-file ninefold-1.8-update.zip 26647221 804aa8c2d7ee42d2dd25cdec581fb3682c90fd95d59efad43d1cd7d925c6ec59
-* A clock on the desktop with the weather and the time in three cities. Click it to choose them, drag it anywhere
+file ninefold-1.8.1-update.zip 28790523 103db6c80f15bf7987ca6e510e0f5008d5b62941a394b217a3133f607972d8be
+* Slime and Punishment: teams of snails, a garden that falls to bits and fourteen dreadful weapons. For two to four, or against the computer
+* New Balls Please: tennis for one or two, eight players, five courts and the Strawberry Cup. Edwin plays, and plays well
+* Both work with game controllers, one each for two at tennis
+* From 1.8: A clock on the desktop with the weather and the time in three cities. Click it to choose them, drag it anywhere
 * Appearance has everything about looks in one window: themes, small pictures of all the desktop pictures, fonts and more
-* Windows open, close and roll up smoothly, and the Bin leaps for joy when it is emptied
-* Find shows a list of all it found, to open or to show in its folder
-* A chime when Ninefold starts, and six new alert sounds, an owl among them: Sound, in the Apple menu
 
 item Death Keeps Time
 version 4.1
@@ -313,6 +313,36 @@ file death-takes-the-sleeper-1.1.nfapp 4448287 8ffe1c500d576916bf530387394497902
 * Drag the corner of the window and the picture grows with it
 * The music no longer ticks
 
+item Slime and Punishment
+version 1.0
+shelf Games
+by Indigo Computers
+needs 1.0
+line Snails with sprouts, eggs and no hard feelings
+about Two to four teams of snails take turns to lob dreadful things over a garden that falls to bits. Mind the wind, and stay out of the water. Fourteen weapons, five places to ruin, and computer players who are easy, clever or crafty. Play with friends at one keyboard or with a controller. The last team standing wins. The others get a very small gravestone.
+icon 22
+opens Applications/Slime and Punishment
+picture slime-and-punishment.jpg
+file slime-and-punishment-1.0.nfapp 1107707 e56c28b7564b66da85b0c0b3ce09b7776ca61a1f1dbc3a1a6747a4e5ace31769
+* Snails, a garden and fourteen dreadful weapons
+* Five places, two to four teams, three sorts of computer player
+* Keyboard or controller, in a window or on the whole screen
+
+item New Balls Please
+version 1.0
+shelf Games
+by Indigo Computers
+needs 1.0
+line Tennis for one or two, and a cat
+about Proper tennis with proper scoring: drive, slice, lob and smash on five courts, from the lawn to a rooftop at night. Eight players, each with a way of their own, for two people (a controller each, or one keyboard) or for you against the computer. Win seven matches and the Strawberry Cup is yours. Edwin is in the final. He has never been known to let anybody win.
+icon 23
+opens Applications/New Balls Please
+picture new-balls-please.jpg
+file new-balls-please-1.0.nfapp 1036152 362fbde80f5e70e7885f1bccbf6eaec3771ad5e212d8c04315f2b62f75511ed8
+* Tennis for one or two: eight players, five courts, proper scoring
+* The Strawberry Cup: seven matches, with Edwin in the last
+* Keyboard or a controller each, in a window or on the whole screen
+
 item Quiz Night
 version 2.0
 shelf Games
@@ -320,7 +350,7 @@ by Indigo Computers
 needs 1.0
 line A general knowledge quiz round a board, for two to four
 about Roll the die, choose your way round the board and answer. Win a badge for each of the six sorts of question, then get one last one right. All new in 2.0: a pixel art pub with four regulars, as the sixteen bit computers would have had it, and nearly fourteen hundred questions, the 250 very hard ones among them. Buzzers for everybody, and computer players (easy, clever or genius) for any empty chair. Mind the squares with a paw on. Edwin does as he likes.
-icon 22
+icon 24
 opens Applications/Quiz Night
 picture quiz-night.jpg
 file quiz-night-2.0.nfapp 210743 90c273e76813d3f8f87c34c338c4c5e6125ede00af5f82542035e54ebecb6e84
@@ -335,7 +365,7 @@ by Indigo Computers
 needs 1.0
 line Make programs of your own
 about Put buttons and pictures in a window, say in a few plain words what they do, and press Run. When you are pleased with it, turn it into a real application for the desktop.
-icon 23
+icon 25
 opens Applications/Tinker
 picture tinker.jpg
 file tinker-1.1.nfapp 256524 51738c49cdedd48fda2dbdaaff8f1b11eb6884391de92cdac2faa866bb3ad3fa
@@ -349,7 +379,7 @@ by Indigo Computers
 needs 1.2
 line This shop
 about Everything made for Ninefold in one place. New games and new versions of what you have appear here by themselves.
-icon 24
+icon 26
 opens Applications/Corner Shop
 file corner-shop-1.2.nfapp 67436 6fcb30df516306945337be76ae8222f9d3812e4d7fdcb427a1a0f8795958caf8
 * Drag the corner of the window to any size, and everything in it finds its new place
