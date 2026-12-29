@@ -1,5 +1,5 @@
 Ninefold Shelf 1
-issue 59
+issue 64
 date 29 December 2026
 sheet icons-31023837.png
 
@@ -32,19 +32,19 @@ file edwin-s-night-out-1.1.nfapp 2206008 489dc058711862f78136c8ef718b459702ee2d1
 * A new Window menu: as big as fits, or the usual size again
 
 item Ninefold
-version 1.8.3
+version 1.8.4
 shelf System
 by Indigo Computers
 needs 1.0
 line The system itself
 about The newest Ninefold. It is fetched like everything else here, and Software Update then installs it as the computer restarts. Your documents and settings are left alone, and the version before is kept.
 icon 2
-file ninefold-1.8.3-update.zip 31544506 006a7ace2739ea8bd981fc894240bc0cb2481685a8276dc96eb414206f027bde
-* Edwin talks. Now and then a bubble comes up over his head, with something in it that nobody asked for
-* He meows in five ways, answers back when he is clicked, stroked, fed or run over, and has views on the program you are using
-* Had enough? Edwin Talks, in the Special menu, hushes him. So does the cat in the Control Strip
-* From 1.8.2: Edwin's Night Out 3D: the rooftops of London all the way round. Ten places, thirty hidden bells and one magpie. In Corner Shop, under Games
-* It works with game controllers: the shoulder buttons look round Edwin
+file ninefold-1.8.4-update.zip 31593479 d12fc12d305b2fe91026f82a38d9910d8add341cdedcef04799ff6a9b9d88760
+* Music plays on behind the screen saver, and so does everything else: what is being fetched is fetched
+* Flipside 2.0: rooms to talk in, friends and when they are about, wishes it goes on looking for, and several searches at once
+* Party Line 2.0: friends, everything said to you in one place, talk that is remembered, links that open, and three looks
+* Letterbox: links open in the Web Browser, and two letters of a name are enough for somebody you have written to before
+* Magpie: a picture of its speed, and a double-click opens what was fetched
 
 item Death Keeps Time
 version 4.1
@@ -232,7 +232,7 @@ file knick-knacks-1.1.nfapp 474247 2217855ce7b419e30836d2983a4572dc4d461ebe94349
 * Drag the corner of the window and the picture grows with it
 
 item Party Line
-version 1.1
+version 2.0
 shelf Internet
 by Indigo Computers
 needs 1.0
@@ -241,9 +241,11 @@ about Rooms full of people talking about everything, on as many as six networks 
 icon 16
 opens Applications/Party Line
 picture party-line.jpg
-file party-line-1.1.nfapp 92360 597aa2737e171f4026a725dadc9bf4bbef67ae8a52b29488b8cb3a2a1c8a07a5
-* Drag the corner of the window to any size, and everything in it finds its new place
-* The box beside the title makes it as big as fits
+file party-line-2.0.nfapp 110812 b7abf6122aace7febafa0a129b1c340dff53280f4dd200f00c222f3d5f780ad7
+* Friends, and when they are about
+* For You: everything said to you, in one place
+* What was said is remembered, and links open in the Web Browser
+* Three looks, quiet rooms, commands of your own
 
 item Web Browser
 version 3.1
@@ -273,7 +275,7 @@ file paper-round-1.1.nfapp 178846 43499f46a8b78b9732e870fe472b635cb3b9a3c4ac2be5
 * The box beside the title makes it as big as fits
 
 item Letterbox
-version 1.1
+version 1.2
 shelf Internet
 by Indigo Computers
 needs 1.0
@@ -281,9 +283,10 @@ line Electronic mail
 about Read and write your mail, with pictures and attachments, on an account that speaks IMAP. The line is always secure.
 icon 19
 opens Applications/Letterbox
-file letterbox-1.1.nfapp 106469 2e1329b778b7810296b3dd13abec4f9b9c1bc922bb6078c25edaf024d7ed4786
-* Drag the corner of the window to any size, and everything in it finds its new place
-* The box beside the title makes it as big as fits
+file letterbox-1.2.nfapp 109621 c6512cdb415657972650860fe849d8eabae1839300d6639e2a6e63e3d3d019e6
+* Links open in the Web Browser
+* Two letters of a name are enough for somebody you have written to
+* A letter can be saved as text
 
 item Jukebox
 version 1.0
