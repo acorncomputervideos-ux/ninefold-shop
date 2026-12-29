@@ -1,5 +1,5 @@
 Ninefold Shelf 1
-issue 58
+issue 59
 date 29 December 2026
 sheet icons-31023837.png
 
@@ -32,19 +32,19 @@ file edwin-s-night-out-1.1.nfapp 2206008 489dc058711862f78136c8ef718b459702ee2d1
 * A new Window menu: as big as fits, or the usual size again
 
 item Ninefold
-version 1.8.2
+version 1.8.3
 shelf System
 by Indigo Computers
 needs 1.0
 line The system itself
 about The newest Ninefold. It is fetched like everything else here, and Software Update then installs it as the computer restarts. Your documents and settings are left alone, and the version before is kept.
 icon 2
-file ninefold-1.8.2-update.zip 31493764 d347ca602bb8be29eb6eb09aef373d07a01240bf707208b5c4ccf2b948842936
-* Edwin's Night Out 3D: the rooftops of London all the way round. Ten places, thirty hidden bells and one magpie. In Corner Shop, under Games
+file ninefold-1.8.3-update.zip 31544506 006a7ace2739ea8bd981fc894240bc0cb2481685a8276dc96eb414206f027bde
+* Edwin talks. Now and then a bubble comes up over his head, with something in it that nobody asked for
+* He meows in five ways, answers back when he is clicked, stroked, fed or run over, and has views on the program you are using
+* Had enough? Edwin Talks, in the Special menu, hushes him. So does the cat in the Control Strip
+* From 1.8.2: Edwin's Night Out 3D: the rooftops of London all the way round. Ten places, thirty hidden bells and one magpie. In Corner Shop, under Games
 * It works with game controllers: the shoulder buttons look round Edwin
-* From 1.8.1: Slime and Punishment: teams of snails, a garden that falls to bits and fourteen dreadful weapons. For two to four, or against the computer
-* New Balls Please: tennis for one or two, eight players, five courts and the Strawberry Cup. Edwin plays, and plays well
-* Both work with game controllers, one each for two at tennis
 
 item Death Keeps Time
 version 4.1
