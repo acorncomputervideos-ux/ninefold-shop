@@ -201,6 +201,16 @@ A whole new mystery for Mr. Anatole Tessel, in pixel art, with its own music: tw
 Mrs. Lawes is at the bar. Edwin is on the train."""
 
 [[item]]
+name = "Hellcat"
+shelf = "Games"
+icon = "hellcat_app"
+picture = "hellcat.jpg"
+line = "Three in the morning, nine circles down, one cat"
+about = """Edwin is up, obviously, and somebody has left a cat flap open in the coal cellar. Nine circles of a cat's idea of hell: hounds, exploding cucumbers, skeleton postmen, demon vacuum cleaners, the Vet, a giant thieving magpie and a dog with three heads.
+Six weapons, from claws to the Nine Tails. Huge scratching posts to climb, secrets to scratch at, a pit to last in, and one or two cats on the same screen. Puns for fans of a certain band from Toronto.
+W, S, A and D go, the mouse looks and fires, Space jumps, Q meows. Game controllers work too."""
+
+[[item]]
 name = "Edwin's Night Out 3D"
 shelf = "Games"
 icon = "nightout3d_app"

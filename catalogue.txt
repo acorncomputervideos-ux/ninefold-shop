@@ -1,7 +1,7 @@
 Ninefold Shelf 1
-issue 65
+issue 67
 date 29 December 2026
-sheet icons-31023837.png
+sheet icons-714218c8.png
 
 item Skirting Board Grand Prix
 version 1.1
@@ -32,19 +32,19 @@ file edwin-s-night-out-1.1.nfapp 2206008 489dc058711862f78136c8ef718b459702ee2d1
 * A new Window menu: as big as fits, or the usual size again
 
 item Ninefold
-version 1.8.4
+version 1.8.5
 shelf System
 by Indigo Computers
 needs 1.0
 line The system itself
 about The newest Ninefold. It is fetched like everything else here, and Software Update then installs it as the computer restarts. Your documents and settings are left alone, and the version before is kept.
 icon 2
-file ninefold-1.8.4-update.zip 31593479 d12fc12d305b2fe91026f82a38d9910d8add341cdedcef04799ff6a9b9d88760
-* Music plays on behind the screen saver, and so does everything else: what is being fetched is fetched
+file ninefold-1.8.5-update.zip 37190296 c5976eac5a0a145627eda60fb100a5afb3408e4a9bddb3f8a3f148459ad3bef2
+* Hellcat: a 3D shooting game with a cat in it. Three in the morning, nine circles down, six weapons and a giant thieving magpie. In Corner Shop, under Games
+* Hellcat works with game controllers, and Edwin has opinions about it
+* From 1.8.4: Music plays on behind the screen saver, and so does everything else: what is being fetched is fetched
 * Flipside 2.0: rooms to talk in, friends and when they are about, wishes it goes on looking for, and several searches at once
 * Party Line 2.0: friends, everything said to you in one place, talk that is remembered, links that open, and three looks
-* Letterbox: links open in the Web Browser, and two letters of a name are enough for somebody you have written to before
-* Magpie: a picture of its speed, and a double-click opens what was fetched
 
 item Death Keeps Time
 version 4.1
@@ -316,6 +316,22 @@ file death-takes-the-sleeper-1.1.nfapp 4448287 8ffe1c500d576916bf530387394497902
 * Drag the corner of the window and the picture grows with it
 * The music no longer ticks
 
+item Hellcat
+version 1.0
+shelf Games
+by Indigo Computers
+needs 1.0
+line Three in the morning, nine circles down, one cat
+about Edwin is up, obviously, and somebody has left a cat flap open in the coal cellar. Nine circles of a cat's idea of hell: hounds, exploding cucumbers, skeleton postmen, demon vacuum cleaners, the Vet, a giant thieving magpie and a dog with three heads. Six weapons, from claws to the Nine Tails. Huge scratching posts to climb, secrets to scratch at, a pit to last in, and one or two cats on the same screen. Puns for fans of a certain band from Toronto. W, S, A and D go, the mouse looks and fires, Space jumps, Q meows. Game controllers work too.
+icon 22
+opens Applications/Hellcat
+picture hellcat.jpg
+file hellcat-1.0.nfapp 5592342 ddc70807d676c7ebf95c381597064f08e9ed329370264fe70676fc89fec416ba
+* The first Hellcat: Edwin, three in the morning, and a house that has it coming.
+* Claws, hairballs and worse. Eleven places to get through, and something that shines.
+* Full screen, with the mouse and keyboard or a controller. Two can play, side by side.
+* A magpie. You'll know it when you see it.
+
 item Edwin's Night Out 3D
 version 1.0
 shelf Games
@@ -323,7 +339,7 @@ by Indigo Computers
 needs 1.0
 line The rooftops of London, all the way round
 about That magpie has his bell again, and this time Edwin is going after it in three dimensions. Run any way you like, jump from roof to roof, climb the ivy and pounce. Ten places: chimney pots, the market after hours, barges in the fog, snow on the slates, the works of the great clock, and a nest at the very top. Three bells are hidden in each, and there are dogs, hedgehogs and an owl to mind. Arrows run, Space jumps, X pounces, Q and E look round. F fills the screen. Game controllers work too.
-icon 22
+icon 23
 opens Applications/Edwin's Night Out 3D
 picture edwins-night-out-3d.jpg
 file edwin-s-night-out-3d-1.0.nfapp 2174242 00248155f8f579ea4b3bf1de56f8e5cbf6cd19f0be1174366141a28f549fa14c
@@ -336,7 +352,7 @@ by Indigo Computers
 needs 1.0
 line The internet of 1997, by telephone
 about A proper dialler, as they were on a Mac in 1997. Pick who to connect to, put your number in, click Connect and listen to the modem scream. Then open the browser and wait for a picture of a cat to come down the wire, a bit at a time, at four pence a minute. Visit Edwin's home page, the Dancing Gerbils and a man who has seen a lorry. Ask Gladys anything. Chat in the Front Room. Fetch a file, and see how far you get before somebody wants the phone. All of it is pretend: no number is ever rung and it never goes near your network. The names in the menu are only names, and nothing to do with the companies that had them. The telephone bill is pretend too, but it will still give you a turn.
-icon 23
+icon 24
 opens Applications/Engaged Tone
 picture engaged-tone.jpg
 file engaged-tone-1.1.nfapp 534501 e5a33d89988c7b8f43fd0eef363d6a8b176ffacb89891c042c0ee4439a043032
@@ -349,7 +365,7 @@ by Indigo Computers
 needs 1.0
 line Snails with sprouts, eggs and no hard feelings
 about Two to four teams of snails take turns to lob dreadful things over a garden that falls to bits. Mind the wind, and stay out of the water. Fourteen weapons, five places to ruin, and computer players who are easy, clever or crafty. Play with friends at one keyboard or with a controller. The last team standing wins. The others get a very small gravestone.
-icon 24
+icon 25
 opens Applications/Slime and Punishment
 picture slime-and-punishment.jpg
 file slime-and-punishment-1.0.nfapp 1107707 e56c28b7564b66da85b0c0b3ce09b7776ca61a1f1dbc3a1a6747a4e5ace31769
@@ -364,7 +380,7 @@ by Indigo Computers
 needs 1.0
 line Tennis for one or two, and a cat
 about Proper tennis with proper scoring: drive, slice, lob and smash on five courts, from the lawn to a rooftop at night. Eight players, each with a way of their own, for two people (a controller each, or one keyboard) or for you against the computer. Win seven matches and the Strawberry Cup is yours. Edwin is in the final. He has never been known to let anybody win.
-icon 25
+icon 26
 opens Applications/New Balls Please
 picture new-balls-please.jpg
 file new-balls-please-1.0.nfapp 1036152 362fbde80f5e70e7885f1bccbf6eaec3771ad5e212d8c04315f2b62f75511ed8
@@ -379,7 +395,7 @@ by Indigo Computers
 needs 1.0
 line A general knowledge quiz round a board, for two to four
 about Roll the die, choose your way round the board and answer. Win a badge for each of the six sorts of question, then get one last one right. All new in 2.0: a pixel art pub with four regulars, as the sixteen bit computers would have had it, and nearly fourteen hundred questions, the 250 very hard ones among them. Buzzers for everybody, and computer players (easy, clever or genius) for any empty chair. Mind the squares with a paw on. Edwin does as he likes.
-icon 26
+icon 27
 opens Applications/Quiz Night
 picture quiz-night.jpg
 file quiz-night-2.0.nfapp 210743 90c273e76813d3f8f87c34c338c4c5e6125ede00af5f82542035e54ebecb6e84
@@ -394,7 +410,7 @@ by Indigo Computers
 needs 1.0
 line Make programs of your own
 about Put buttons and pictures in a window, say in a few plain words what they do, and press Run. When you are pleased with it, turn it into a real application for the desktop.
-icon 27
+icon 28
 opens Applications/Tinker
 picture tinker.jpg
 file tinker-1.1.nfapp 256524 51738c49cdedd48fda2dbdaaff8f1b11eb6884391de92cdac2faa866bb3ad3fa
@@ -408,7 +424,7 @@ by Indigo Computers
 needs 1.2
 line This shop
 about Everything made for Ninefold in one place. New games and new versions of what you have appear here by themselves.
-icon 28
+icon 29
 opens Applications/Corner Shop
 file corner-shop-1.2.nfapp 67436 6fcb30df516306945337be76ae8222f9d3812e4d7fdcb427a1a0f8795958caf8
 * Drag the corner of the window to any size, and everything in it finds its new place
