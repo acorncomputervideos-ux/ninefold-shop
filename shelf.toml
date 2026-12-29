@@ -201,6 +201,16 @@ A whole new mystery for Mr. Anatole Tessel, in pixel art, with its own music: tw
 Mrs. Lawes is at the bar. Edwin is on the train."""
 
 [[item]]
+name = "Edwin's Night Out 3D"
+shelf = "Games"
+icon = "nightout3d_app"
+picture = "edwins-night-out-3d.jpg"
+line = "The rooftops of London, all the way round"
+about = """That magpie has his bell again, and this time Edwin is going after it in three dimensions. Run any way you like, jump from roof to roof, climb the ivy and pounce.
+Ten places: chimney pots, the market after hours, barges in the fog, snow on the slates, the works of the great clock, and a nest at the very top. Three bells are hidden in each, and there are dogs, hedgehogs and an owl to mind.
+Arrows run, Space jumps, X pounces, Q and E look round. F fills the screen. Game controllers work too."""
+
+[[item]]
 name = "Engaged Tone"
 shelf = "Games"
 icon = "engaged_app"
