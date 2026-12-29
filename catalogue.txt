@@ -1,5 +1,5 @@
 Ninefold Shelf 1
-issue 67
+issue 68
 date 29 December 2026
 sheet icons-714218c8.png
 
@@ -32,19 +32,19 @@ file edwin-s-night-out-1.1.nfapp 2206008 489dc058711862f78136c8ef718b459702ee2d1
 * A new Window menu: as big as fits, or the usual size again
 
 item Ninefold
-version 1.8.5
+version 1.8.6
 shelf System
 by Indigo Computers
 needs 1.0
 line The system itself
 about The newest Ninefold. It is fetched like everything else here, and Software Update then installs it as the computer restarts. Your documents and settings are left alone, and the version before is kept.
 icon 2
-file ninefold-1.8.5-update.zip 37190296 c5976eac5a0a145627eda60fb100a5afb3408e4a9bddb3f8a3f148459ad3bef2
-* Hellcat: a 3D shooting game with a cat in it. Three in the morning, nine circles down, six weapons and a giant thieving magpie. In Corner Shop, under Games
-* Hellcat works with game controllers, and Edwin has opinions about it
-* From 1.8.4: Music plays on behind the screen saver, and so does everything else: what is being fetched is fetched
-* Flipside 2.0: rooms to talk in, friends and when they are about, wishes it goes on looking for, and several searches at once
-* Party Line 2.0: friends, everything said to you in one place, talk that is remembered, links that open, and three looks
+file ninefold-1.8.6-update.zip 37238302 fdeaad59f8705b82be31e44628396a738462e98c06d9f6851c500dd7a5ed5792
+* Edwin has more than twice as much to say: knock-knock jokes, views on the weather and on more of your programs, and he talks in his sleep
+* He has bad habits now. He runs about for no reason, most of all at three in the morning, and if somebody leaves a mug near the edge of a window...
+* Keep clicking him and he gets cross. Keep on after that and he goes off in a huff
+* Four new noises to go with it all
+* From 1.8.5: Hellcat: a 3D shooting game with a cat in it. Three in the morning, nine circles down, six weapons and a giant thieving magpie. In Corner Shop, under Games
 
 item Death Keeps Time
 version 4.1
