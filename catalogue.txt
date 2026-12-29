@@ -1,5 +1,5 @@
 Ninefold Shelf 1
-issue 64
+issue 65
 date 29 December 2026
 sheet icons-31023837.png
 
@@ -330,19 +330,17 @@ file edwin-s-night-out-3d-1.0.nfapp 2174242 00248155f8f579ea4b3bf1de56f8e5cbf6cd
 * The rooftops of London, all the way round: ten places, thirty hidden bells and one magpie
 
 item Engaged Tone
-version 1.0
+version 1.1
 shelf Games
 by Indigo Computers
 needs 1.0
 line The internet of 1997, by telephone
-about Click Connect. Listen to the modem scream. Wait for a picture of a cat to come down the wire, a bit at a time, at four pence a minute. Visit Edwin's home page, the Dancing Gerbils and a man who has seen a lorry. Ask Gladys anything. Chat in the Front Room. Fetch a file, and see how far you get before somebody wants the phone. All of it is pretend: it never goes near your network. The telephone bill is pretend too, but it will still give you a turn.
+about A proper dialler, as they were on a Mac in 1997. Pick who to connect to, put your number in, click Connect and listen to the modem scream. Then open the browser and wait for a picture of a cat to come down the wire, a bit at a time, at four pence a minute. Visit Edwin's home page, the Dancing Gerbils and a man who has seen a lorry. Ask Gladys anything. Chat in the Front Room. Fetch a file, and see how far you get before somebody wants the phone. All of it is pretend: no number is ever rung and it never goes near your network. The names in the menu are only names, and nothing to do with the companies that had them. The telephone bill is pretend too, but it will still give you a turn.
 icon 23
 opens Applications/Engaged Tone
 picture engaged-tone.jpg
-file engaged-tone-1.0.nfapp 529706 e17cb1505164f97a8ebe8d21ec2dc8bff923e4abb502f0f929d541615469640d
-* Dial up PigeonNet: a tone, a number, an engaged tone, a scream
-* A dozen pages that take their time, a chat room, pop-ups that breed
-* A telephone bill
+file engaged-tone-1.1.nfapp 534501 e5a33d89988c7b8f43fd0eef363d6a8b176ffacb89891c042c0ee4439a043032
+* A proper dialler, as they were: who to connect to, your name, your number, the modem's own words, and redialling when it is engaged. The browser and the bill have new looks too.
 
 item Slime and Punishment
 version 1.0
