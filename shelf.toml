@@ -3,6 +3,15 @@
 # catalogue.txt from the two. Plain letters only.
 
 [[item]]
+name = "It Was Like That"
+shelf = "Games"
+icon = "innocent_app"
+picture = "it-was-like-that.jpg"
+line = "Three in the morning. A shelf. Edwin."
+about = """You are Edwin, it is three in the morning, and everything in this house is far too near the edge of something. Push it off.
+The noise wakes the human upstairs, so when the light goes on, be somewhere else: asleep on a cushion, or in a box that is much too small. Five rooms, zoomies, a red dot, hairballs, a tree, and a great deal of asking for food."""
+
+[[item]]
 name = "Skirting Board Grand Prix"
 shelf = "Games"
 icon = "skirting_app"
