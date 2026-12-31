@@ -1,5 +1,5 @@
 Ninefold Shelf 1
-issue 95
+issue 96
 date 31 December 2026
 sheet icons-97749ed6.png
 
@@ -358,7 +358,7 @@ file slime-and-punishment-1.1.nfapp 1106359 f1e814d8ad5530a03157212b03d6afecf0bc
 * A new title screen, with proper lettering and whose it is along the bottom
 
 item VECTOR
-version 1.2
+version 1.3
 shelf Games
 by Indigo Computers
 needs 1.8.11
@@ -367,8 +367,8 @@ about VECTOR: Beyond the Grid. A small robot with one very large eye wakes up tw
 icon 26
 opens Applications/VECTOR
 picture vector.jpg
-file vector-1.2.nfapp 15608348 e21b96c1c1b838d5578f1ba574f623a78ce760a101db2b943766d73d4c40547e
-* The Ore Run: a new level, in a mine cart with no brakes. All the music done again, with real instruments, eleven tunes of it. Arrivals, footsteps, a controller that shakes, and the right buttons for whichever you have. And a booklet, with pages that turn
+file vector-1.3.nfapp 15634681 ce6b8c68fe0228b1487f24a487a4e1111bce695eae8d666773403cd8e7a2ee2f
+* The way he moves, done again. Jump out of a dash and he keeps the speed; see to one machine after another and it counts, and every fourth is worth a cell; knock one into the next. Crystals go up the scale and off to be counted, and the camera looks where he is going. A jump during a dash used to be lost: not any more
 
 item Square Go
 version 1.2
