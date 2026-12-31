@@ -240,6 +240,15 @@ Fourteen weapons, five places to ruin, and computer players who are easy, clever
 The last team standing wins. The others get a very small gravestone."""
 
 [[item]]
+name = "VECTOR"
+shelf = "Games"
+icon = "vector_app"
+picture = "vector.jpg"
+line = "Beyond the Grid. A 3D adventure"
+about = """VECTOR: Beyond the Grid. A small robot with one very large eye wakes up two hundred and fifty years late, in a world whose lights have gone out. A 3D platform adventure through four worlds and twenty levels: floating islands, a factory nobody told to stop, a city under the sea, and the Core itself. Jump, spin, dash, pound and pulse; beat four bosses; find the records the Architects left; and decide, at the end, what the Null deserves.
+Three endings, secret levels, races against the clock, and nine tunes you will be humming. Works with a controller. (c) 2026 Indigo Computers."""
+
+[[item]]
 name = "Square Go"
 shelf = "Games"
 icon = "squarego_app"
