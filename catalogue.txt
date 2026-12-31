@@ -1,5 +1,5 @@
 Ninefold Shelf 1
-issue 92
+issue 93
 date 31 December 2026
 sheet icons-97749ed6.png
 
@@ -358,7 +358,7 @@ file slime-and-punishment-1.1.nfapp 1106359 f1e814d8ad5530a03157212b03d6afecf0bc
 * A new title screen, with proper lettering and whose it is along the bottom
 
 item VECTOR
-version 1.0
+version 1.1
 shelf Games
 by Indigo Computers
 needs 1.0
@@ -367,8 +367,8 @@ about VECTOR: Beyond the Grid. A small robot with one very large eye wakes up tw
 icon 26
 opens Applications/VECTOR
 picture vector.jpg
-file vector-1.0.nfapp 4373313 749bdfbff206957c5ad7d7a2b66de50596b7d1760109fa944b4fe96d2e696c29
-* The first release: four worlds, twenty levels, four bosses and three endings. Game controllers work in it straight away
+file vector-1.1.nfapp 4722574 1108bbf30d0d0a2c33c1b52724b24d423218b1a9419e3d29201f5edffce7ca56
+* An opening film with its own music, a proper entrance for every boss and a slow-motion finish, and VECTOR has habits of his own now: leave him standing about and see
 
 item Square Go
 version 1.2
