@@ -1,7 +1,7 @@
 Ninefold Shelf 1
-issue 71
+issue 73
 date 31 December 2026
-sheet icons-94fcea6f.png
+sheet icons-ab5a641d.png
 
 item It Was Like That
 version 1.0
@@ -45,19 +45,19 @@ file edwin-s-night-out-1.1.nfapp 2206008 489dc058711862f78136c8ef718b459702ee2d1
 * A new Window menu: as big as fits, or the usual size again
 
 item Ninefold
-version 1.8.8
+version 1.8.9
 shelf System
 by Indigo Computers
 needs 1.0
 line The system itself
 about The newest Ninefold. It is fetched like everything else here, and Software Update then installs it as the computer restarts. Your documents and settings are left alone, and the version before is kept.
 icon 3
-file ninefold-1.8.8-update.zip 33130305 e5069fa00008261330d0a3fd1604290ea4b92dde0da39facc8dbc8aeadaea9bc
-* It Was Like That knows its way round a game controller: stick to walk, A to jump, X for the paw, B to look innocent, Y to demand food, and the shoulders for zoomies and hairballs
+file ninefold-1.8.9-update.zip 35346241 60712f75285db90475d5ba6427d7d21430903d38880aabfd9f8709241a647823
+* Square Go, a new fighting game set in Fife, is in Corner Shop. Controllers work in it straight away, one each for two
+* Edwin has something to say about it, being in it
+* From 1.8.8: It Was Like That knows its way round a game controller: stick to walk, A to jump, X for the paw, B to look innocent, Y to demand food, and the shoulders for zoomies and hairballs
 * From 1.8.7: Hellcat is gone: this update takes it off your card
 * From 1.8.6: Edwin has more than twice as much to say: knock-knock jokes, views on the weather and on more of your programs, and he talks in his sleep
-* He has bad habits now. He runs about for no reason, most of all at three in the morning, and if somebody leaves a mug near the edge of a window...
-* Keep clicking him and he gets cross. Keep on after that and he goes off in a huff
 
 item Death Keeps Time
 version 4.1
@@ -370,6 +370,22 @@ file slime-and-punishment-1.0.nfapp 1107707 e56c28b7564b66da85b0c0b3ce09b7776ca6
 * Five places, two to four teams, three sorts of computer player
 * Keyboard or controller, in a window or on the whole screen
 
+item Square Go
+version 1.0
+shelf Games
+by Indigo Computers
+needs 1.0
+line Falling out, all over Fife
+about A proper one-on-one fighting game, for two people (a controller each, or one keyboard) or for you against the computer. Eight of Fife's finest settle it from the Glen to Anstruther harbour: Maureen and her handbag, Big Alan and his lollipop, a dinner lady, a librarian, a builder, a caber tosser, a lost morris dancer, and Edwin. Take away their Dignity, fill up your Huff, and let it out: raining dumplings, flying cabers, or a car straight across the Lang Toun. Beat the other seven to be Champion of the Kingdom.
+icon 26
+opens Applications/Square Go
+picture square-go.jpg
+file square-go-1.0.nfapp 2216297 cd67b99a4d715d61b0581942fde636efb54fbf4bc39068b411c119bff98d79a5
+* A fighting game for one or two: eight fighters, eight places round Fife
+* The Kingdom Tour: beat the other seven, Edwin last, with an ending for each of you
+* Simple moves, no finger-twisting: light, heavy, Special and a good huff
+* Keyboard or a controller each, in a window or on the whole screen
+
 item New Balls Please
 version 1.0
 shelf Games
@@ -377,7 +393,7 @@ by Indigo Computers
 needs 1.0
 line Tennis for one or two, and a cat
 about Proper tennis with proper scoring: drive, slice, lob and smash on five courts, from the lawn to a rooftop at night. Eight players, each with a way of their own, for two people (a controller each, or one keyboard) or for you against the computer. Win seven matches and the Strawberry Cup is yours. Edwin is in the final. He has never been known to let anybody win.
-icon 26
+icon 27
 opens Applications/New Balls Please
 picture new-balls-please.jpg
 file new-balls-please-1.0.nfapp 1036152 362fbde80f5e70e7885f1bccbf6eaec3771ad5e212d8c04315f2b62f75511ed8
@@ -392,7 +408,7 @@ by Indigo Computers
 needs 1.0
 line A general knowledge quiz round a board, for two to four
 about Roll the die, choose your way round the board and answer. Win a badge for each of the six sorts of question, then get one last one right. All new in 2.0: a pixel art pub with four regulars, as the sixteen bit computers would have had it, and nearly fourteen hundred questions, the 250 very hard ones among them. Buzzers for everybody, and computer players (easy, clever or genius) for any empty chair. Mind the squares with a paw on. Edwin does as he likes.
-icon 27
+icon 28
 opens Applications/Quiz Night
 picture quiz-night.jpg
 file quiz-night-2.0.nfapp 210743 90c273e76813d3f8f87c34c338c4c5e6125ede00af5f82542035e54ebecb6e84
@@ -407,7 +423,7 @@ by Indigo Computers
 needs 1.0
 line Make programs of your own
 about Put buttons and pictures in a window, say in a few plain words what they do, and press Run. When you are pleased with it, turn it into a real application for the desktop.
-icon 28
+icon 29
 opens Applications/Tinker
 picture tinker.jpg
 file tinker-1.1.nfapp 256524 51738c49cdedd48fda2dbdaaff8f1b11eb6884391de92cdac2faa866bb3ad3fa
@@ -421,7 +437,7 @@ by Indigo Computers
 needs 1.2
 line This shop
 about Everything made for Ninefold in one place. New games and new versions of what you have appear here by themselves.
-icon 29
+icon 30
 opens Applications/Corner Shop
 file corner-shop-1.2.nfapp 67436 6fcb30df516306945337be76ae8222f9d3812e4d7fdcb427a1a0f8795958caf8
 * Drag the corner of the window to any size, and everything in it finds its new place

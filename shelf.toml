@@ -240,6 +240,15 @@ Fourteen weapons, five places to ruin, and computer players who are easy, clever
 The last team standing wins. The others get a very small gravestone."""
 
 [[item]]
+name = "Square Go"
+shelf = "Games"
+icon = "squarego_app"
+picture = "square-go.jpg"
+line = "Falling out, all over Fife"
+about = """A proper one-on-one fighting game, for two people (a controller each, or one keyboard) or for you against the computer. Eight of Fife's finest settle it from the Glen to Anstruther harbour: Maureen and her handbag, Big Alan and his lollipop, a dinner lady, a librarian, a builder, a caber tosser, a lost morris dancer, and Edwin.
+Take away their Dignity, fill up your Huff, and let it out: raining dumplings, flying cabers, or a car straight across the Lang Toun. Beat the other seven to be Champion of the Kingdom."""
+
+[[item]]
 name = "New Balls Please"
 shelf = "Games"
 icon = "tennis_app"
