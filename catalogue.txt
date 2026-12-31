@@ -1,5 +1,5 @@
 Ninefold Shelf 1
-issue 93
+issue 95
 date 31 December 2026
 sheet icons-97749ed6.png
 
@@ -43,19 +43,19 @@ file edwin-s-night-out-1.2.nfapp 2204755 69481c04d5d346f7a56aeff69e1974b5a7c0a1e
 * A new title screen, with proper lettering and whose it is along the bottom
 
 item Ninefold
-version 1.8.10
+version 1.8.11
 shelf System
 by Indigo Computers
 needs 1.0
 line The system itself
 about The newest Ninefold. It is fetched like everything else here, and Software Update then installs it as the computer restarts. Your documents and settings are left alone, and the version before is kept.
 icon 3
-file ninefold-1.8.10-update.zip 39778364 57243be2cc756a0fa27936c20315245c22759ffad84a4cb13cd6ebf5806bd5e5
-* VECTOR: Beyond the Grid, a 3D platform adventure in four worlds, is in Corner Shop. Controllers work in it straight away
+file ninefold-1.8.11-update.zip 51014412 f828232879f571d094d332023e76d731832d09c8a8b80fac0058ec7ba20cd4c9
+* VECTOR 1.2 is in Corner Shop, and it wants this update. There is a mine cart. It has no brakes
+* Controllers can shake now, in games that ask: VECTOR does, and there is a switch for it in his Options
+* From 1.8.10: VECTOR: Beyond the Grid, a 3D platform adventure in four worlds, is in Corner Shop. Controllers work in it straight away
 * Edwin has met it
 * New title screens for sixteen games, in Corner Shop too: proper lettering, and whose they are along the bottom
-* From 1.8.9: Square Go, a new fighting game set in Fife, is in Corner Shop. Controllers work in it straight away, one each for two
-* Edwin has something to say about it, being in it
 
 item Death Keeps Time
 version 4.2
@@ -358,17 +358,17 @@ file slime-and-punishment-1.1.nfapp 1106359 f1e814d8ad5530a03157212b03d6afecf0bc
 * A new title screen, with proper lettering and whose it is along the bottom
 
 item VECTOR
-version 1.1
+version 1.2
 shelf Games
 by Indigo Computers
-needs 1.0
+needs 1.8.11
 line Beyond the Grid. A 3D adventure
-about VECTOR: Beyond the Grid. A small robot with one very large eye wakes up two hundred and fifty years late, in a world whose lights have gone out. A 3D platform adventure through four worlds and twenty levels: floating islands, a factory nobody told to stop, a city under the sea, and the Core itself. Jump, spin, dash, pound and pulse; beat four bosses; find the records the Architects left; and decide, at the end, what the Null deserves. Three endings, secret levels, races against the clock, and nine tunes you will be humming. Works with a controller. (c) 2026 Indigo Computers.
+about VECTOR: Beyond the Grid. A small robot with one very large eye wakes up two hundred and fifty years late, in a world whose lights have gone out. A 3D platform adventure through four worlds and twenty-one levels: floating islands, a factory nobody told to stop, a city under the sea, and the Core itself. Jump, spin, dash, pound and pulse; beat four bosses; find the records the Architects left; and decide, at the end, what the Null deserves. Three endings, secret levels, races against the clock, a mine cart with no brakes, and eleven tunes you will be humming. Comes with its own illustrated booklet. Works with a controller. (c) 2026 Indigo Computers.
 icon 26
 opens Applications/VECTOR
 picture vector.jpg
-file vector-1.1.nfapp 4722574 1108bbf30d0d0a2c33c1b52724b24d423218b1a9419e3d29201f5edffce7ca56
-* An opening film with its own music, a proper entrance for every boss and a slow-motion finish, and VECTOR has habits of his own now: leave him standing about and see
+file vector-1.2.nfapp 15608348 e21b96c1c1b838d5578f1ba574f623a78ce760a101db2b943766d73d4c40547e
+* The Ore Run: a new level, in a mine cart with no brakes. All the music done again, with real instruments, eleven tunes of it. Arrivals, footsteps, a controller that shakes, and the right buttons for whichever you have. And a booklet, with pages that turn
 
 item Square Go
 version 1.2
