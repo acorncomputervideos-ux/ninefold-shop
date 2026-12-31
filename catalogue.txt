@@ -1,5 +1,5 @@
 Ninefold Shelf 1
-issue 73
+issue 74
 date 31 December 2026
 sheet icons-ab5a641d.png
 
@@ -371,7 +371,7 @@ file slime-and-punishment-1.0.nfapp 1107707 e56c28b7564b66da85b0c0b3ce09b7776ca6
 * Keyboard or controller, in a window or on the whole screen
 
 item Square Go
-version 1.0
+version 1.1
 shelf Games
 by Indigo Computers
 needs 1.0
@@ -380,7 +380,8 @@ about A proper one-on-one fighting game, for two people (a controller each, or o
 icon 26
 opens Applications/Square Go
 picture square-go.jpg
-file square-go-1.0.nfapp 2216297 cd67b99a4d715d61b0581942fde636efb54fbf4bc39068b411c119bff98d79a5
+file square-go-1.1.nfapp 2229959 53b3a75c8776c43ef22bb1df8f5d47c32796ff869f35ec23039e9521efedb405
+* New faces for all eight: proper eyes, brows and hats that sit where hats should
 * A fighting game for one or two: eight fighters, eight places round Fife
 * The Kingdom Tour: beat the other seven, Edwin last, with an ending for each of you
 * Simple moves, no finger-twisting: light, heavy, Special and a good huff
