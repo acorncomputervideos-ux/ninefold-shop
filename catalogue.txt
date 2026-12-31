@@ -1,6 +1,6 @@
 Ninefold Shelf 1
-issue 70
-date 29 December 2026
+issue 71
+date 31 December 2026
 sheet icons-94fcea6f.png
 
 item It Was Like That
@@ -45,19 +45,19 @@ file edwin-s-night-out-1.1.nfapp 2206008 489dc058711862f78136c8ef718b459702ee2d1
 * A new Window menu: as big as fits, or the usual size again
 
 item Ninefold
-version 1.8.7
+version 1.8.8
 shelf System
 by Indigo Computers
 needs 1.0
 line The system itself
 about The newest Ninefold. It is fetched like everything else here, and Software Update then installs it as the computer restarts. Your documents and settings are left alone, and the version before is kept.
 icon 3
-file ninefold-1.8.7-update.zip 31646397 161436b89a4f382572c323fa7b2c89af8af85e87f007931032c0143f0fc431dc
-* Hellcat is gone: this update takes it off your card
+file ninefold-1.8.8-update.zip 33130305 e5069fa00008261330d0a3fd1604290ea4b92dde0da39facc8dbc8aeadaea9bc
+* It Was Like That knows its way round a game controller: stick to walk, A to jump, X for the paw, B to look innocent, Y to demand food, and the shoulders for zoomies and hairballs
+* From 1.8.7: Hellcat is gone: this update takes it off your card
 * From 1.8.6: Edwin has more than twice as much to say: knock-knock jokes, views on the weather and on more of your programs, and he talks in his sleep
 * He has bad habits now. He runs about for no reason, most of all at three in the morning, and if somebody leaves a mug near the edge of a window...
 * Keep clicking him and he gets cross. Keep on after that and he goes off in a huff
-* Four new noises to go with it all
 
 item Death Keeps Time
 version 4.1
