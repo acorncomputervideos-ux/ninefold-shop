@@ -1,33 +1,34 @@
 Ninefold Shelf 1
-issue 103
+issue 104
 date 1 January 2027
-sheet icons-2aec8c35.png
+sheet icons-98890b43.png
 
 item Ninefold Radio
-version 1.1
+version 1.2
 shelf Applications
 by Indigo Computers
-needs 2.0
+needs 2.1
 line A station inside your computer
 about Nine records, all our own, by bands that do not exist, with Rosalind Peck to play them, Gerald Ottershaw to read the news and Terry Nibbs to sell you things you do not need. The news is about your computer: what you opened today, how full the Bin is, and what Edwin has been up to. It needs no Internet, and nobody else can hear it. Needs Ninefold 2.0.
 icon 0
 opens Applications/Ninefold Radio
 picture ninefold-radio.jpg
-file ninefold-radio-1.1.nfapp 15168367 db81071a148fb0caa7e54c66a536082e9335f992238c5ecc4de466fa67215eff
-* Its buttons and boxes have the new look
+file ninefold-radio-1.2.nfapp 15168389 ebda1e221f8f5811a2baa5d47d1462ae4a102f116cc32f1a501abe2922fe1e83
+* Links open in Ninefold Navigator, the Web Browser's new name
 
 item Earshot
-version 1.1
+version 1.2
 shelf Internet
 by Indigo Computers
-needs 2.0
+needs 2.1
 line Podcasts, and where you got to
 about Find a podcast, follow it, and its new episodes are waiting for you each day. Listen as it comes, or keep it on the card for later. Stop half way, and it carries on from there; faster or slower, back fifteen seconds, and a timer for falling asleep to. Free, with no account.
 icon 1
 opens Applications/Earshot
 picture earshot.jpg
-file earshot-1.1.nfapp 154081 fc93230ab74a846ebd62f48c22f0c5818ea807a3a826b43c8f3853c1e0a50664
-* Its buttons and boxes have the new look
+file earshot-1.2.nfapp 154850 69ad86d55d05381c16d6576a4a895bae7029b80787845741d73ecce02ff407d0
+* WebP and SVG pictures, and older secure sites
+* Links open in Ninefold Navigator
 
 item It Was Like That
 version 1.2
@@ -70,19 +71,19 @@ file edwin-s-night-out-1.3.nfapp 2205183 2d7390812adc8bd52e7d60b34171c0074a5a046
 * Trophies and a best score, which the Games Room keeps on its shelf
 
 item Ninefold
-version 2.0
+version 2.1
 shelf System
 by Indigo Computers
 needs 1.0
 line The system itself
 about The newest Ninefold. It is fetched like everything else here, and Software Update then installs it as the computer restarts. Your documents and settings are left alone, and the version before is kept.
 icon 5
-file ninefold-2.0-update.zip 54930530 fc2d554daa5640903927c54c1aec1a6823347390e9262d915ddc2c8098377dc4
-* Ninefold 2.0. A new look: Porcelain by day, Nocturne by night, and it changes over at sunset by itself. Would you rather have the old one? Indigo Menu > Settings > Appearance has every theme there ever was
-* Find Anything: press Command-Space and type a few letters. Programs, files, songs, settings, letters: whatever it is, it is there
-* Over the Fence: the other Ninefolds on your network are houses in a street. Say hello, talk, hand files over, and play tennis, Square Go, the racing or chess with each other, each on your own computer
-* The Games Room: all your games on one big shelf, made for the sofa and a controller, with trophies and best scores. The controller's Home button goes there from anywhere
-* Rescue: if Ninefold won't start properly it offers to help: back to the version before, or to any day that Safety Net kept. Tapping Shift as it starts asks for it
+file ninefold-2.1-update.zip 55412705 dfcea46a988d782659b02c6057ef85cd658ef7ac5901416213107922bb46a80c
+* Ninefold 2.1. The Web Browser is Ninefold Navigator 4.0 now, with a lighthouse of its own, and it runs JavaScript, so a great many more sites work and look right
+* The Reader: when a page is an article, press Reader by its address for just the words, in big type, on paper, white or night
+* Private tabs (Command-N) leave nothing behind. Reopen Closed Tab is in the File menu, and Pick Up Where You Left Off is in Go
+* Downloads have a page of their own in the Go menu, and Find lights up every place a word is as you type it
+* Older secure sites open too, and so do the web's newer pictures, WebP and SVG, in every program that shows pictures
 
 item Death Keeps Time
 version 4.3
@@ -258,57 +259,60 @@ file knick-knacks-1.2.nfapp 474406 68f2ef464f90cd748ed0d39ca13b91f16440ae67c4b9c
 * Its buttons and boxes have the new look
 
 item Party Line
-version 2.1
+version 2.2
 shelf Internet
 by Indigo Computers
-needs 2.0
+needs 2.1
 line Internet Relay Chat
 about Rooms full of people talking about everything, on as many as six networks at once, over secure lines. A list of rooms, private talks, and a sound when somebody calls you.
 icon 19
 opens Applications/Party Line
 picture party-line.jpg
-file party-line-2.1.nfapp 110605 246339ee325e1ffa3cd93b840fb47109728a5864432c39ec65846dfecde03e7f
-* Its buttons and boxes have the new look
+file party-line-2.2.nfapp 110612 34aeda55044991a1e8dad16ccbfc71be58e8650b75670e592e1d4f72e9ab04fe
+* Links open in Ninefold Navigator, the Web Browser's new name
 
-item Web Browser
-version 3.2
+item Ninefold Navigator
+version 4.0
 shelf Internet
 by Indigo Computers
-needs 2.0
+needs 2.1
 line Read the web
-about Pages, pictures, forms, tabs and bookmarks, over secure connections. It doesn't run the programs inside pages, which makes it quick, quiet and hard to follow about.
+about Modern pages with JavaScript, tabs, private tabs and bookmarks, over secure connections. The Reader shows an article and nothing else, in big type. Downloads have a list of their own, and it picks up where you left off.
 icon 20
-opens Applications/Web Browser
-picture web-browser.jpg
-file web-browser-3.2.nfapp 261344 ec96244f78ea88a50552cfc779cae897e625dc739370b97809ab1bbdb0c91e8d
-* The printers that Press Room finds: pages on paper
-* Its start page fits the new look
+opens Applications/Ninefold Navigator
+picture ninefold-navigator.jpg
+file ninefold-navigator-4.0.nfapp 656805 ae73a0447d961b750b1885176944240a387d3f33f164077a09f78a94c4d67cc8
+* JavaScript: a great many more sites work
+* The Reader: press Reader by an article's address for just the words, in big type
+* Private tabs, Reopen Closed Tab, and Pick Up Where You Left Off
+* A list of downloads, and Find that lights up every place as you type
+* Pages look right: pictures, corners, shadows and columns; older secure sites open too
 
 item Paper Round
-version 1.3
+version 1.4
 shelf Internet
 by Indigo Computers
-needs 2.0
+needs 2.1
 line The news, delivered
 about Choose the papers and websites you like and read their news on one front page, with pictures, folders and a place for the stories worth keeping. It reads RSS and Atom, and needs no account. Edwin brings it over when some comes.
 icon 21
 opens Applications/Paper Round
 picture paper-round.jpg
-file paper-round-1.3.nfapp 179258 a585120331f1d77d6bd0e2fc1f483f0628d52c25cef221e29111cd6d230ffe1e
-* Its buttons and boxes have the new look
+file paper-round-1.4.nfapp 206628 4700c7cce0b2f4c62fe8fcf42bfc672f92b80f5ed770e2494a31530e146556c3
+* WebP and SVG pictures, and older secure sites
+* Links open in Ninefold Navigator
 
 item Letterbox
-version 1.3
+version 1.4
 shelf Internet
 by Indigo Computers
-needs 2.0
+needs 2.1
 line Electronic mail
 about Read and write your mail, with pictures and attachments, on an account that speaks IMAP. The line is always secure.
 icon 22
 opens Applications/Letterbox
-file letterbox-1.3.nfapp 110297 77372fb426f62f3a11157dbfaf95c0a04edd2be3366b22c9167ef1b679b7aeb3
-* Find Anything finds your letters, and opens them
-* Its buttons and boxes have the new look
+file letterbox-1.4.nfapp 110288 5a324bde55d8cab7f318c2e883968531174e7c1870312733ac55e4a7af44f80a
+* Links open in Ninefold Navigator, the Web Browser's new name
 
 item Jukebox
 version 1.1
@@ -431,17 +435,17 @@ file quiz-night-2.2.nfapp 210749 a889aeb1be49460b6572ceaa759aeed33b9101f9965086d
 * Trophies and a best score, which the Games Room keeps on its shelf
 
 item Tinker
-version 1.2
+version 1.3
 shelf Applications
 by Indigo Computers
-needs 2.0
+needs 2.1
 line Make programs of your own
 about Put buttons and pictures in a window, say in a few plain words what they do, and press Run. When you are pleased with it, turn it into a real application for the desktop.
 icon 32
 opens Applications/Tinker
 picture tinker.jpg
-file tinker-1.2.nfapp 256492 3e05c9530911e2a0ef0461badd0111d67399abf6782b203ac3bfb00a02f23ac7
-* Its buttons and boxes have the new look
+file tinker-1.3.nfapp 256997 9a6f91730ed9d7f47b4d930a624d3a6ab1b777aa00a8ff431730619084a5e2c2
+* The web's newer pictures, WebP and SVG, can be put in
 
 item Corner Shop
 version 1.4
