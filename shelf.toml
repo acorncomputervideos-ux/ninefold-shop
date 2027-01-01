@@ -21,6 +21,15 @@ about = """Find a podcast, follow it, and its new episodes are waiting for you e
 Stop half way, and it carries on from there; faster or slower, back fifteen seconds, and a timer for falling asleep to. Free, with no account."""
 
 [[item]]
+name = "Pocket Post"
+shelf = "Internet"
+icon = "pocketpost_app"
+picture = "pocket-post.jpg"
+line = "Your phone and your Ninefold"
+about = """Point your phone's camera at the square on the screen, and photos, files and words go both ways. There is nothing to install on the phone.
+What you send is kept in Downloads, and dropping a file on the window sends it to your phone. Both need to be on the same Wi-Fi."""
+
+[[item]]
 name = "It Was Like That"
 shelf = "Games"
 icon = "innocent_app"
