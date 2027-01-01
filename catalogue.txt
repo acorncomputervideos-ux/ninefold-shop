@@ -1,5 +1,5 @@
 Ninefold Shelf 1
-issue 108
+issue 109
 date 1 January 2027
 sheet icons-98890b43.png
 
@@ -17,7 +17,7 @@ file ninefold-radio-1.3.nfapp 21444552 6de01af85f57844e11f0b510b5a7c208d38e11de9
 * Five stations now, on a dial that really turns, with hiss in between. The Small Hours: jazz, rain, and nobody else awake. Radio Barnacle: loud records from a small boat. Gravity: very serious talk, and no music. Edwin FM: mostly about dinner, and you can feed him. Nobody admits to the one at the far end.
 
 item Earshot
-version 1.2
+version 1.3
 shelf Internet
 by Indigo Computers
 needs 2.1
@@ -26,9 +26,9 @@ about Find a podcast, follow it, and its new episodes are waiting for you each d
 icon 1
 opens Applications/Earshot
 picture earshot.jpg
-file earshot-1.2.nfapp 154850 69ad86d55d05381c16d6576a4a895bae7029b80787845741d73ecce02ff407d0
-* WebP and SVG pictures, and older secure sites
-* Links open in Ninefold Navigator
+file earshot-1.3.nfapp 155306 d6be07b59cc997b92e4d042ee3cf3625448e70b41e7672950b050b2d3bf878e0
+* BBC podcasts play again: their sound lives at very long addresses, and the ends were being cut off
+* If an address ever is too long, it says so
 
 item It Was Like That
 version 1.2
