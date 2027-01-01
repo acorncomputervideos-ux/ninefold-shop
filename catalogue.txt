@@ -1,20 +1,20 @@
 Ninefold Shelf 1
-issue 105
+issue 106
 date 1 January 2027
 sheet icons-98890b43.png
 
 item Ninefold Radio
-version 1.2
+version 1.3
 shelf Applications
 by Indigo Computers
-needs 2.1
+needs 2.0
 line A station inside your computer
 about Nine records, all our own, by bands that do not exist, with Rosalind Peck to play them, Gerald Ottershaw to read the news and Terry Nibbs to sell you things you do not need. The news is about your computer: what you opened today, how full the Bin is, and what Edwin has been up to. It needs no Internet, and nobody else can hear it. Needs Ninefold 2.0.
 icon 0
 opens Applications/Ninefold Radio
 picture ninefold-radio.jpg
-file ninefold-radio-1.2.nfapp 15168389 ebda1e221f8f5811a2baa5d47d1462ae4a102f116cc32f1a501abe2922fe1e83
-* Links open in Ninefold Navigator, the Web Browser's new name
+file ninefold-radio-1.3.nfapp 21444552 6de01af85f57844e11f0b510b5a7c208d38e11de91e0fa9059c1210786776bb7
+* Five stations now, on a dial that really turns, with hiss in between. The Small Hours: jazz, rain, and nobody else awake. Radio Barnacle: loud records from a small boat. Gravity: very serious talk, and no music. Edwin FM: mostly about dinner, and you can feed him. Nobody admits to the one at the far end.
 
 item Earshot
 version 1.2
