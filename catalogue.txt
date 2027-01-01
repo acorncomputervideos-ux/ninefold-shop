@@ -1,139 +1,140 @@
 Ninefold Shelf 1
-issue 101
+issue 103
 date 1 January 2027
 sheet icons-2aec8c35.png
 
 item Ninefold Radio
-version 1.0
+version 1.1
 shelf Applications
 by Indigo Computers
-needs 1.9
+needs 2.0
 line A station inside your computer
-about Nine records, all our own, by bands that do not exist, with Rosalind Peck to play them, Gerald Ottershaw to read the news and Terry Nibbs to sell you things you do not need. The news is about your computer: what you opened today, how full the Bin is, and what Edwin has been up to. It needs no Internet, and nobody else can hear it. Needs Ninefold 1.9.
+about Nine records, all our own, by bands that do not exist, with Rosalind Peck to play them, Gerald Ottershaw to read the news and Terry Nibbs to sell you things you do not need. The news is about your computer: what you opened today, how full the Bin is, and what Edwin has been up to. It needs no Internet, and nobody else can hear it. Needs Ninefold 2.0.
 icon 0
 opens Applications/Ninefold Radio
 picture ninefold-radio.jpg
-file ninefold-radio-1.0.nfapp 15168324 7e97efff37f1da667952141e4a7db97565eb51f559c777319aea45cc784afd1b
-* On the air for the first time
+file ninefold-radio-1.1.nfapp 15168367 db81071a148fb0caa7e54c66a536082e9335f992238c5ecc4de466fa67215eff
+* Its buttons and boxes have the new look
 
 item Earshot
-version 1.0
+version 1.1
 shelf Internet
 by Indigo Computers
-needs 1.0
+needs 2.0
 line Podcasts, and where you got to
 about Find a podcast, follow it, and its new episodes are waiting for you each day. Listen as it comes, or keep it on the card for later. Stop half way, and it carries on from there; faster or slower, back fifteen seconds, and a timer for falling asleep to. Free, with no account.
 icon 1
 opens Applications/Earshot
 picture earshot.jpg
-file earshot-1.0.nfapp 154127 fd481b67868b99cfa4b6e6195e6b4e39ca70818fb9c31b2bc08e3066f8ed8443
-* The first one: find a podcast, follow it, listen now or keep it for later
+file earshot-1.1.nfapp 154081 fc93230ab74a846ebd62f48c22f0c5818ea807a3a826b43c8f3853c1e0a50664
+* Its buttons and boxes have the new look
 
 item It Was Like That
-version 1.1
+version 1.2
 shelf Games
 by Indigo Computers
-needs 1.0
+needs 2.0
 line Three in the morning. A shelf. Edwin.
 about You are Edwin, it is three in the morning, and everything in this house is far too near the edge of something. Push it off. The noise wakes the human upstairs, so when the light goes on, be somewhere else: asleep on a cushion, or in a box that is much too small. Five rooms, zoomies, a red dot, hairballs, a tree, and a great deal of asking for food.
 icon 2
 opens Applications/It Was Like That
 picture it-was-like-that.jpg
-file it-was-like-that-1.1.nfapp 1484502 75e36fe4b19a696dbd08c04fdf7ae3abd16ac599b89e20181fccd4ae3f2697b9
-* A new title screen, with proper lettering and whose it is along the bottom
+file it-was-like-that-1.2.nfapp 1484937 5e5deeffbee276bfc848d0e881aa6607bcf9d8925cfaf9a56ded47a7623eee8b
+* Trophies and a best score, which the Games Room keeps on its shelf
 
 item Skirting Board Grand Prix
-version 1.2
+version 1.3
 shelf Games
 by Indigo Computers
-needs 1.0
+needs 2.0
 line Tiny cars, all round the house
 about Race a bus, a tractor, an ice cream van or a cat in a roller skate round the breakfast table, across the homework, under the bed and down the garden path. Mind the milk, the marbles and Edwin's paw. A cup to win, ghosts to beat, and two of you can play at one keyboard.
 icon 3
 opens Applications/Skirting Board Grand Prix
 picture skirting-board-grand-prix.jpg
-file skirting-board-grand-prix-1.2.nfapp 3544477 05cef2236d98b8a0604641db7d2bf8278de46416fd2dad71a92e3136445a5c8c
-* A new title screen, with proper lettering and whose it is along the bottom
+file skirting-board-grand-prix-1.3.nfapp 3554740 fa2f62453d7c67ff8871a70e7b2ab71fd54b1dea406b2a7e1788ebe2e8199719
+* Race somebody on another Ninefold, each on your own screen: Over the Fence, and then Racing
+* Trophies and a best score, which the Games Room keeps on its shelf
 
 item Edwin's Night Out
-version 1.2
+version 1.3
 shelf Games
 by Indigo Computers
-needs 1.0
+needs 2.0
 line One cat, nine lives, all of London
 about A magpie has stolen Edwin's bell, and he wants it back. Chase it over the rooftops, the market, the river, the snow and up the great clock: fifteen levels of washing lines, loose slates, owls, hedgehogs and the dog next door, with three golden bells hidden in each.
 icon 4
 opens Applications/Edwin's Night Out
 picture edwins-night-out.jpg
-file edwin-s-night-out-1.2.nfapp 2204755 69481c04d5d346f7a56aeff69e1974b5a7c0a1e78826baa828142ed7f67a09a3
-* A new title screen, with proper lettering and whose it is along the bottom
+file edwin-s-night-out-1.3.nfapp 2205183 2d7390812adc8bd52e7d60b34171c0074a5a04612b557be84c6d281b93327b79
+* Trophies and a best score, which the Games Room keeps on its shelf
 
 item Ninefold
-version 1.9
+version 2.0
 shelf System
 by Indigo Computers
 needs 1.0
 line The system itself
 about The newest Ninefold. It is fetched like everything else here, and Software Update then installs it as the computer restarts. Your documents and settings are left alone, and the version before is kept.
 icon 5
-file ninefold-1.9-update.zip 52382453 b4ded97a84d33e7e559d92a0741ed2e1d172ac0dc246fec40499b6bf5c416778
-* Ninefold has a proper welcome now, with music: your name, your picture, a password if you want one, how it should look, and then Edwin shows you round. To see his tour again: Help > Edwin Shows You Round
-* And a login screen, if you choose a password. Special > Lock Screen and Log Out are new. Settings > Login changes all of it
-* Safety Net keeps a copy of everything on a USB stick, every hour, by itself, and takes you back to any day. Put a stick in and open Safety Net
-* Real printing: Press Room finds the printers on your network and prints on paper
-* The Indigo Menu is tidier: shorter, the same in every program, with its lists beside it
+file ninefold-2.0-update.zip 54930530 fc2d554daa5640903927c54c1aec1a6823347390e9262d915ddc2c8098377dc4
+* Ninefold 2.0. A new look: Porcelain by day, Nocturne by night, and it changes over at sunset by itself. Would you rather have the old one? Indigo Menu > Settings > Appearance has every theme there ever was
+* Find Anything: press Command-Space and type a few letters. Programs, files, songs, settings, letters: whatever it is, it is there
+* Over the Fence: the other Ninefolds on your network are houses in a street. Say hello, talk, hand files over, and play tennis, Square Go, the racing or chess with each other, each on your own computer
+* The Games Room: all your games on one big shelf, made for the sofa and a controller, with trophies and best scores. The controller's Home button goes there from anywhere
+* Rescue: if Ninefold won't start properly it offers to help: back to the version before, or to any day that Safety Net kept. Tapping Shift as it starts asks for it
 
 item Death Keeps Time
-version 4.2
+version 4.3
 shelf Games
 by Indigo Computers
-needs 1.0
+needs 2.0
 line A murder mystery in the London of the 1920s
 about London, a foggy night in 1926. Sir Hector Marchbanks has been shot in a locked study, and a broken clock says when. Mr. Anatole Tessel does not believe the clock. Point and click, in proper pixel art, with music: 29 places, thirty people, one murderer. And in the box on the shelf, a board game with a different murderer every time. New: the same pixel art in much better light, and a tidier panel in lacquer and brass. Twelve short cases, an album of cigarette cards, cuttings and records to fill, who is who in the notebook, and a cat to stroke.
 icon 6
 opens Applications/Death Keeps Time
 picture death-keeps-time.jpg
-file death-keeps-time-4.2.nfapp 4545645 bef5517b0aebcea7118e291f1c9c8ed8527a35b463911eb41c0d82a155f2c513
-* A new title screen, with proper lettering and whose it is along the bottom
+file death-keeps-time-4.3.nfapp 4546114 b5683d7cc08e1ff0dd5885f8e183d288270782905db3902e76f6b2021712eca3
+* Trophies and a best score, which the Games Room keeps on its shelf
 
 item Green Baize
-version 1.2
+version 1.3
 shelf Games
 by Indigo Computers
-needs 1.0
+needs 2.0
 line Snooker and pool in three dimensions
 about Get down behind the cue, walk round the table, or see it all from above. Snooker, six reds, eight ball and nine ball against six people, from Doris (here for the sherry) to the Professor, or a friend. With spin, and every stroke to see again.
 icon 7
 opens Applications/Green Baize
 picture green-baize.jpg
-file green-baize-1.2.nfapp 118154 c3374fb5765fa9af50ab53396799ce2de0be2f4775ace2d31188784680f7943c
-* A new title screen, with proper lettering and whose it is along the bottom
+file green-baize-1.3.nfapp 118530 829d495e74f62103df0bcb3d0f2f8776f45be3b777c1ad5a55da91555c0cc91b
+* Trophies and a best score, which the Games Room keeps on its shelf
 
 item Corner Pocket
-version 1.2
+version 1.3
 shelf Games
 by Indigo Computers
-needs 1.0
+needs 2.0
 line Pool, seen from above
 about Eight ball and nine ball in a hall that never shuts. Aim, pull back, put some spin on it, and let go. Six people to beat, a friend to take turns with, or the table to yourself, where a stroke can be taken back.
 icon 8
 opens Applications/Corner Pocket
 picture corner-pocket.jpg
-file corner-pocket-1.2.nfapp 105831 516b6770ec6e931225d0aed5328e81a992cb0bf4a3a1ecd9d674b9221882b144
-* A new title screen, with proper lettering and whose it is along the bottom
+file corner-pocket-1.3.nfapp 106297 443aa9edb5ede2f24d2ba3843563437ce7e6e1d2b8f4cfb56d4611433a22d11a
+* Trophies and a best score, which the Games Room keeps on its shelf
 
 item Dunfermline Manager
-version 4.2
+version 4.3
 shelf Games
 by Indigo Computers
-needs 1.0
+needs 2.0
 line Football management, season 1996-97
 about Run Dunfermline, or any of 153 other clubs in the English and Scottish leagues. Buy, sell, pick the team, choose the tactics and watch the match being played, all in 256 colours, as it should be. New: a bigger, better match with a proper stand behind it, and every page tidied. Answer the papers, take a challenge, mind the weather, and keep your promises.
 icon 9
 opens Applications/Dunfermline Manager
 picture dunfermline-manager.jpg
-file dunfermline-manager-4.2.nfapp 513155 101205224da296e94f0c5a92379ff8dd6e8fd4e8309fe5fd3fa005e1dee2122a
-* A new title screen, with proper lettering and whose it is along the bottom
+file dunfermline-manager-4.3.nfapp 513555 58b77a9ce78fa1fbdf14f4993b0e751f6c3b546b24cd8ab09a9f580c5ddda9ef
+* Trophies and a best score, which the Games Room keeps on its shelf
 
 item Ninefold Doom
 version 1.0
@@ -152,210 +153,202 @@ file ninefold-doom-1.0.nfapp 22190417 2df9c2b8bb3a1dc95528eb84249450ad853960fa5a
 * On the whole screen or in a window, with sound, music and saved games
 
 item Nimby
-version 1.2
+version 1.3
 shelf Games
 by Indigo Computers
-needs 1.0
+needs 2.0
 line Build a town, and keep it happy
 about Roads, houses, factories, power, and people with opinions about all of them. Mind the budget, mind the traffic, and mind the giant cat.
 icon 11
 opens Applications/Nimby
 picture nimby.jpg
-file nimby-1.2.nfapp 189051 283c4cddc65f89d774d146cbc42a865b7dc61e60a3597f1f4c7c4da8016d5982
-* A new title screen, with proper lettering and whose it is along the bottom
+file nimby-1.3.nfapp 189533 caa5026fd2dc017bd6d17fb9c28ca3c8e4fa4ba3ed43dd43969cef653e24af78
+* Trophies and a best score, which the Games Room keeps on its shelf
 
 item Night Fair
-version 2.2
+version 2.3
 shelf Games
 by Indigo Computers
-needs 1.0
+needs 2.0
 line A 16-bit pinball table under the coloured lights
 about One table, a fairground after dark. Light the letters, ride the big wheel, and get two balls going for the jackpot. Z and / work the flippers. All drawn in 32 colours, as a home computer of 1990 would have.
 icon 12
 opens Applications/Night Fair
 picture night-fair.jpg
-file night-fair-2.2.nfapp 131656 b76a8275645d79af4f2a070e3fa3f4d080a9e13423268f60677dea5e69c01551
-* A new title screen, with proper lettering and whose it is along the bottom
+file night-fair-2.3.nfapp 131957 ee00119656cd0ed570041130ad156b937eb88d7ce2495b731f39920fd62c69c8
+* Trophies and a best score, which the Games Room keeps on its shelf
 
 item Nine Greens
-version 1.1
+version 1.2
 shelf Games
 by Indigo Computers
-needs 1.0
+needs 2.0
 line Miniature golf, nine holes
 about Nine holes, each more awkward than the last. Pull back from the ball, let go, and try to look as if you meant it. For one to four players.
 icon 13
 opens Applications/Nine Greens
 picture nine-greens.jpg
-file nine-greens-1.1.nfapp 72418 4ac896a4cca2c8d31ee328ea90df6e8329572c8ef5c652b20f41e7d0a846cbd2
-* The whole screen: Command-F, or the new Window menu. Move the pointer to the very top for the menus
-* Drag the corner of the window and the picture grows with it
+file nine-greens-1.2.nfapp 72854 52ca1e9be622731c92eba04c37cac823ac6ed6a322465b2547bf378ffdc99af1
+* Trophies and a best score, which the Games Room keeps on its shelf
 
 item Paper Wings
-version 1.2
+version 1.3
 shelf Games
 by Indigo Computers
-needs 1.0
+needs 2.0
 line Fly a paper plane over four little worlds
 about A flying game in three dimensions, over four little worlds. Steer through the rings, pick up the stars, save your puffs of wind for when you need them, or just fly about and look at the view.
 icon 14
 opens Applications/Paper Wings
 picture paper-wings.jpg
-file paper-wings-1.2.nfapp 182160 4f8ee6de0fe7e0b5ee2975a7421b7ec470728915006c42514c747864ba738fd2
-* A new title screen, with proper lettering and whose it is along the bottom
+file paper-wings-1.3.nfapp 182615 1276cc8b9d1f5ebeefc1e3543036db3cf52464f7e71599077a5d57f46cc74c1b
+* Trophies and a best score, which the Games Room keeps on its shelf
 
 item Lost Cluster
-version 1.1
+version 1.2
 shelf Games
 by Indigo Computers
-needs 1.0
+needs 2.0
 line A mystery in words, inside an old computer
 about Somebody has switched the computer on, after a long time. You are a very small program, and you must be here to do something. Type what you would like to do, talk to those you meet, and draw your map as you go.
 icon 15
 opens Applications/Lost Cluster
 picture lost-cluster.jpg
-file lost-cluster-1.1.nfapp 90567 0a78377c458167a13d041bdd7a3050e206fca376bfadbd02fba25cec61d3b59a
-* The whole screen: Command-F, or the new Window menu. Move the pointer to the very top for the menus
-* Drag the corner of the window and the picture grows with it
+file lost-cluster-1.2.nfapp 90938 e35f29edb94ae5ec882105d6486a0dca435a949d27e415fae86033c205c578ef
+* Trophies and a best score, which the Games Room keeps on its shelf
 
 item Chess
-version 1.1
+version 1.2
 shelf Games
 by Indigo Computers
-needs 1.0
+needs 2.0
 line Against the computer, or a friend
 about Six levels, from Pawn, who is kind, to King, who is not. It takes moves back, gives hints, and keeps your games.
 icon 16
 opens Applications/Chess
 picture chess.jpg
-file chess-1.1.nfapp 82877 4c77eea4476fc5cec4d6d032cace05229e557ae3cbba7d1d2514243f9e6acd31
-* The whole screen: Command-F, or the new Window menu. Move the pointer to the very top for the menus
-* Drag the corner of the window and the picture grows with it
+file chess-1.2.nfapp 92709 03ad9876be8add2865eb91f41fd56345a98e67e5871ed981aa1e4c87ffdf6cad
+* Play somebody on another Ninefold: Over the Fence, and then Chess
+* Trophies and a best score, which the Games Room keeps on its shelf
 
 item Patience
-version 1.1
+version 1.2
 shelf Games
 by Indigo Computers
-needs 1.0
+needs 2.0
 line The card game that ate the office
 about Seven columns, four aces, and a tidy green table. Undo as much as you like, and see what happens when you win.
 icon 17
 opens Applications/Patience
 picture patience.jpg
-file patience-1.1.nfapp 72295 51b8e6b3a81cc76063b999ea79630fae91f735328cff320daf147f9f3c2bf36d
-* The whole screen: Command-F, or the new Window menu. Move the pointer to the very top for the menus
-* Drag the corner of the window and the picture grows with it
-* Send Cards Home is now Command-E
+file patience-1.2.nfapp 72817 8854dac22e832960f505f9d0ff55ce64ddf8df5be0297524f5160bf468ee62d8
+* Trophies and a best score, which the Games Room keeps on its shelf
 
 item Knick-Knacks
-version 1.1
+version 1.2
 shelf Applications
 by Indigo Computers
-needs 1.0
+needs 2.0
 line Three toys for your desk
 about A lava lamp in five colours, a snow globe to pick up and shake, and five steel balls that clack. Dim the lights, wind the key for a carol, and get no work done.
 icon 18
 opens Applications/Knick-Knacks
 picture knick-knacks.jpg
-file knick-knacks-1.1.nfapp 474247 2217855ce7b419e30836d2983a4572dc4d461ebe943490954912c3382db60ac8
-* The whole screen: Command-F, or the new Window menu. Move the pointer to the very top for the menus
-* Drag the corner of the window and the picture grows with it
+file knick-knacks-1.2.nfapp 474406 68f2ef464f90cd748ed0d39ca13b91f16440ae67c4b9c485382c97add9f87355
+* Its buttons and boxes have the new look
 
 item Party Line
-version 2.0
+version 2.1
 shelf Internet
 by Indigo Computers
-needs 1.0
+needs 2.0
 line Internet Relay Chat
 about Rooms full of people talking about everything, on as many as six networks at once, over secure lines. A list of rooms, private talks, and a sound when somebody calls you.
 icon 19
 opens Applications/Party Line
 picture party-line.jpg
-file party-line-2.0.nfapp 110812 b7abf6122aace7febafa0a129b1c340dff53280f4dd200f00c222f3d5f780ad7
-* Friends, and when they are about
-* For You: everything said to you, in one place
-* What was said is remembered, and links open in the Web Browser
-* Three looks, quiet rooms, commands of your own
+file party-line-2.1.nfapp 110605 246339ee325e1ffa3cd93b840fb47109728a5864432c39ec65846dfecde03e7f
+* Its buttons and boxes have the new look
 
 item Web Browser
-version 3.1
+version 3.2
 shelf Internet
 by Indigo Computers
-needs 1.0
+needs 2.0
 line Read the web
 about Pages, pictures, forms, tabs and bookmarks, over secure connections. It doesn't run the programs inside pages, which makes it quick, quiet and hard to follow about.
 icon 20
 opens Applications/Web Browser
 picture web-browser.jpg
-file web-browser-3.1.nfapp 259342 2cc74e85bb253587e1b4d06378da18483dff832994cc7cd8ebfe76ee534e36ec
-* Opens addresses that other programs hand it, such as stories from Paper Round
+file web-browser-3.2.nfapp 261344 ec96244f78ea88a50552cfc779cae897e625dc739370b97809ab1bbdb0c91e8d
+* The printers that Press Room finds: pages on paper
+* Its start page fits the new look
 
 item Paper Round
-version 1.2
+version 1.3
 shelf Internet
 by Indigo Computers
-needs 1.9
+needs 2.0
 line The news, delivered
 about Choose the papers and websites you like and read their news on one front page, with pictures, folders and a place for the stories worth keeping. It reads RSS and Atom, and needs no account. Edwin brings it over when some comes.
 icon 21
 opens Applications/Paper Round
 picture paper-round.jpg
-file paper-round-1.2.nfapp 179565 8f5e50390ce7b4ef472c4ad870365e5a89f06d9cbfd6d22e1c7e1fad4e24c8a7
-* It reads podcast feeds as well as it reads the papers
-* Its directions to the network are right for Ninefold 1.9
+file paper-round-1.3.nfapp 179258 a585120331f1d77d6bd0e2fc1f483f0628d52c25cef221e29111cd6d230ffe1e
+* Its buttons and boxes have the new look
 
 item Letterbox
-version 1.2
+version 1.3
 shelf Internet
 by Indigo Computers
-needs 1.0
+needs 2.0
 line Electronic mail
 about Read and write your mail, with pictures and attachments, on an account that speaks IMAP. The line is always secure.
 icon 22
 opens Applications/Letterbox
-file letterbox-1.2.nfapp 109621 c6512cdb415657972650860fe849d8eabae1839300d6639e2a6e63e3d3d019e6
-* Links open in the Web Browser
-* Two letters of a name are enough for somebody you have written to
-* A letter can be saved as text
+file letterbox-1.3.nfapp 110297 77372fb426f62f3a11157dbfaf95c0a04edd2be3366b22c9167ef1b679b7aeb3
+* Find Anything finds your letters, and opens them
+* Its buttons and boxes have the new look
 
 item Jukebox
-version 1.0
+version 1.1
 shelf Applications
 by Indigo Computers
-needs 1.0
+needs 2.0
 line Your music, and radio from everywhere
 about A library, playlists and search for your MP3s, radio stations from all over the world, and lights that dance to it all, on the whole screen if you like.
 icon 23
 opens Applications/Jukebox
 picture jukebox.jpg
-file jukebox-1.0.nfapp 127960 ecf243c15886a0cf5ffb63dd31edb6f8c3a6e8682bc062aadc3e47757c3dc746
-* The same as comes with Ninefold 1.2: get it again here if you have thrown it away
+file jukebox-1.1.nfapp 128106 f0f1a2223abeb3a8be01040887cccedc50ae82ae328d3aadcb15b5fa0192a744
+* Find Anything finds your songs, and plays them
+* Indigo, like the rest of Ninefold 2.0
 
 item Death Takes the Sleeper
-version 1.2
+version 1.3
 shelf Games
 by Indigo Computers
-needs 1.0
+needs 2.0
 line Mr. Tessel's second case: a murder on a night train
 about Hogmanay, 1927. The Night Mail to the Highlands is fast in the snow, there is a dead man in Number Four, and nobody can have got on or off. A whole new mystery for Mr. Anatole Tessel, in pixel art, with its own music: twenty-two scenes, sixteen people, one murderer and eight wrong answers. You need not have played the first. Mrs. Lawes is at the bar. Edwin is on the train.
 icon 24
 opens Applications/Death Takes the Sleeper
 picture death-takes-the-sleeper.jpg
-file death-takes-the-sleeper-1.2.nfapp 4448710 7aedcd79bdb4a886daf865174978461e1916f9873a0840741de94ddf9bec2e0a
-* A new title screen, with proper lettering and whose it is along the bottom
+file death-takes-the-sleeper-1.3.nfapp 4449297 055d2013fc0d7671a44dcbaa4a38ab53c9ed9a9bc993e76c083641db40963c2f
+* Trophies and a best score, which the Games Room keeps on its shelf
 
 item Edwin's Night Out 3D
-version 1.1
+version 1.2
 shelf Games
 by Indigo Computers
-needs 1.0
+needs 2.0
 line The rooftops of London, all the way round
 about That magpie has his bell again, and this time Edwin is going after it in three dimensions. Run any way you like, jump from roof to roof, climb the ivy and pounce. Ten places: chimney pots, the market after hours, barges in the fog, snow on the slates, the works of the great clock, and a nest at the very top. Three bells are hidden in each, and there are dogs, hedgehogs and an owl to mind. Arrows run, Space jumps, X pounces, Q and E look round. F fills the screen. Game controllers work too.
 icon 25
 opens Applications/Edwin's Night Out 3D
 picture edwins-night-out-3d.jpg
-file edwin-s-night-out-3d-1.1.nfapp 2191441 a7eb7ac7be45379db5380442eb0750be633fa1bf4750e93117232821a0c3775e
-* A new title screen, with proper lettering and whose it is along the bottom
+file edwin-s-night-out-3d-1.2.nfapp 2191916 a7b295e87ad0b22193b75d679a3eaa9717b60af3381225e0a7a75a769231f1f0
+* Trophies and a best score, which the Games Room keeps on its shelf
 
 item Engaged Tone
 version 1.1
@@ -371,93 +364,93 @@ file engaged-tone-1.1.nfapp 534501 e5a33d89988c7b8f43fd0eef363d6a8b176ffacb89891
 * A proper dialler, as they were: who to connect to, your name, your number, the modem's own words, and redialling when it is engaged. The browser and the bill have new looks too.
 
 item Slime and Punishment
-version 1.1
+version 1.2
 shelf Games
 by Indigo Computers
-needs 1.0
+needs 2.0
 line Snails with sprouts, eggs and no hard feelings
 about Two to four teams of snails take turns to lob dreadful things over a garden that falls to bits. Mind the wind, and stay out of the water. Fourteen weapons, five places to ruin, and computer players who are easy, clever or crafty. Play with friends at one keyboard or with a controller. The last team standing wins. The others get a very small gravestone.
 icon 27
 opens Applications/Slime and Punishment
 picture slime-and-punishment.jpg
-file slime-and-punishment-1.1.nfapp 1106359 f1e814d8ad5530a03157212b03d6afecf0bcb6cf15ff51802775bead080bcd6f
-* A new title screen, with proper lettering and whose it is along the bottom
+file slime-and-punishment-1.2.nfapp 1106860 57da5f306bcfc2d175cdc58fb98848b207f51263a9009506ce7e6a949a818c55
+* Trophies and a best score, which the Games Room keeps on its shelf
 
 item VECTOR
-version 1.3
+version 1.4
 shelf Games
 by Indigo Computers
-needs 1.8.11
+needs 2.0
 line Beyond the Grid. A 3D adventure
 about VECTOR: Beyond the Grid. A small robot with one very large eye wakes up two hundred and fifty years late, in a world whose lights have gone out. A 3D platform adventure through four worlds and twenty-one levels: floating islands, a factory nobody told to stop, a city under the sea, and the Core itself. Jump, spin, dash, pound and pulse; beat four bosses; find the records the Architects left; and decide, at the end, what the Null deserves. Three endings, secret levels, races against the clock, a mine cart with no brakes, and eleven tunes you will be humming. Comes with its own illustrated booklet. Works with a controller. (c) 2026 Indigo Computers.
 icon 28
 opens Applications/VECTOR
 picture vector.jpg
-file vector-1.3.nfapp 15634681 ce6b8c68fe0228b1487f24a487a4e1111bce695eae8d666773403cd8e7a2ee2f
-* The way he moves, done again. Jump out of a dash and he keeps the speed; see to one machine after another and it counts, and every fourth is worth a cell; knock one into the next. Crystals go up the scale and off to be counted, and the camera looks where he is going. A jump during a dash used to be lost: not any more
+file vector-1.4.nfapp 15635104 de467c136c6b801c37b82e8b5cc28ede68730343ec471fc9c4d0f413f2bed8bc
+* Trophies and a best score, which the Games Room keeps on its shelf
 
 item Square Go
-version 1.2
+version 1.3
 shelf Games
 by Indigo Computers
-needs 1.0
+needs 2.0
 line Falling out, all over Fife
 about A proper one-on-one fighting game, for two people (a controller each, or one keyboard) or for you against the computer. Eight of Fife's finest settle it from the Glen to Anstruther harbour: Maureen and her handbag, Big Alan and his lollipop, a dinner lady, a librarian, a builder, a caber tosser, a lost morris dancer, and Edwin. Take away their Dignity, fill up your Huff, and let it out: raining dumplings, flying cabers, or a car straight across the Lang Toun. Beat the other seven to be Champion of the Kingdom.
 icon 29
 opens Applications/Square Go
 picture square-go.jpg
-file square-go-1.2.nfapp 2228653 6739745696b73dd4427bf9b2e92c1214026164a0ddcebb377fc416ebcd42190c
-* A new title screen, with proper lettering and whose it is along the bottom
+file square-go-1.3.nfapp 2239389 9c3bb24bac52bd7c04314463c97ef954b2443f44b6d4e6b90f5eed8cc86fe868
+* Fight somebody on another Ninefold: Over the Fence, and then Square Go
+* Trophies and a best score, which the Games Room keeps on its shelf
 
 item New Balls Please
-version 1.1
+version 1.2
 shelf Games
 by Indigo Computers
-needs 1.0
+needs 2.0
 line Tennis for one or two, and a cat
 about Proper tennis with proper scoring: drive, slice, lob and smash on five courts, from the lawn to a rooftop at night. Eight players, each with a way of their own, for two people (a controller each, or one keyboard) or for you against the computer. Win seven matches and the Strawberry Cup is yours. Edwin is in the final. He has never been known to let anybody win.
 icon 30
 opens Applications/New Balls Please
 picture new-balls-please.jpg
-file new-balls-please-1.1.nfapp 1035612 c61e7f879fc4afbebc7490af88ed532cd7c0f739c1f60e5ce65b1a0b3340c931
-* A new title screen, with proper lettering and whose it is along the bottom
+file new-balls-please-1.2.nfapp 1045542 13420110e509719c751649006ebd6c33d312d443ca7a96cec41731cce20a359f
+* Play somebody on another Ninefold: Over the Fence, and then Tennis
+* Trophies and a best score, which the Games Room keeps on its shelf
 
 item Quiz Night
-version 2.1
+version 2.2
 shelf Games
 by Indigo Computers
-needs 1.0
+needs 2.0
 line A general knowledge quiz round a board, for two to four
 about Roll the die, choose your way round the board and answer. Win a badge for each of the six sorts of question, then get one last one right. All new in 2.0: a pixel art pub with four regulars, as the sixteen bit computers would have had it, and nearly fourteen hundred questions, the 250 very hard ones among them. Buzzers for everybody, and computer players (easy, clever or genius) for any empty chair. Mind the squares with a paw on. Edwin does as he likes.
 icon 31
 opens Applications/Quiz Night
 picture quiz-night.jpg
-file quiz-night-2.1.nfapp 210360 65eb240c486130d54883bd98e18f9c4736aafe4e3f44a5040d47c02e84cde19f
-* A new title screen, with proper lettering and whose it is along the bottom
+file quiz-night-2.2.nfapp 210749 a889aeb1be49460b6572ceaa759aeed33b9101f9965086dd89f1f98e304a04ef
+* Trophies and a best score, which the Games Room keeps on its shelf
 
 item Tinker
-version 1.1
+version 1.2
 shelf Applications
 by Indigo Computers
-needs 1.0
+needs 2.0
 line Make programs of your own
 about Put buttons and pictures in a window, say in a few plain words what they do, and press Run. When you are pleased with it, turn it into a real application for the desktop.
 icon 32
 opens Applications/Tinker
 picture tinker.jpg
-file tinker-1.1.nfapp 256524 51738c49cdedd48fda2dbdaaff8f1b11eb6884391de92cdac2faa866bb3ad3fa
-* Drag the corner of the window to any size, and everything in it finds its new place
-* The box beside the title makes it as big as fits
+file tinker-1.2.nfapp 256492 3e05c9530911e2a0ef0461badd0111d67399abf6782b203ac3bfb00a02f23ac7
+* Its buttons and boxes have the new look
 
 item Corner Shop
-version 1.3
+version 1.4
 shelf Applications
 by Indigo Computers
-needs 1.2
+needs 2.0
 line This shop
 about Everything made for Ninefold in one place. New games and new versions of what you have appear here by themselves.
 icon 33
 opens Applications/Corner Shop
-file corner-shop-1.3.nfapp 67545 5d76272bf3201d1e7c1a11f6a72233ebc6075ed1728f6296cf178be1791d23b3
-* It takes bigger things than before
-* Its directions to the network are right for Ninefold 1.9
+file corner-shop-1.4.nfapp 67296 031d2e4f35a0931d64a90ebc0daccfbdd5ff40769c9523f5c812b435164249ab
+* Its buttons and boxes have the new look

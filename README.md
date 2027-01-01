@@ -13,7 +13,7 @@ or later, and press Get or Update: there is nothing to do here by hand.
 | `licences/` | the licences of the fonts and of the word list in Ninefold |
 
 By hand: put an `.nfapp` file on a USB disk and open it on Ninefold, or
-put the update there and choose Software Update in the Apple menu.
+put the update there and choose Software Update in the Indigo Menu.
 
 ## What is Ninefold?
 
