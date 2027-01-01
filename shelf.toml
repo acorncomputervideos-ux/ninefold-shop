@@ -3,6 +3,16 @@
 # catalogue.txt from the two. Plain letters only.
 
 [[item]]
+name = "No Fault Found"
+shelf = "Games"
+icon = "nofault_app"
+picture = "no-fault-found.jpg"
+line = "Keyboard not found. Press any key."
+about = """It is March 1985, your uncle is in Tenerife, and his computer repair shop is yours for four weeks. Eight odd machines, a counter full of odder people,
+and error messages nobody should have to read. Look, meter, press, clean and swap; find the blown fuse, the tired battery and the ham sandwich; send a fair bill,
+or don't. Some of them have nothing wrong at all. Sixteen colours, as it should be. Mouse, keyboard or controller, in a window or the whole screen."""
+
+[[item]]
 name = "The Sunday Run"
 shelf = "Games"
 icon = "sundayrun_app"
