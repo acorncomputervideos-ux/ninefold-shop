@@ -1,5 +1,5 @@
 Ninefold Shelf 1
-issue 104
+issue 105
 date 1 January 2027
 sheet icons-98890b43.png
 
@@ -381,7 +381,7 @@ file slime-and-punishment-1.2.nfapp 1106860 57da5f306bcfc2d175cdc58fb98848b207f5
 * Trophies and a best score, which the Games Room keeps on its shelf
 
 item VECTOR
-version 1.4
+version 1.5
 shelf Games
 by Indigo Computers
 needs 2.0
@@ -390,8 +390,10 @@ about VECTOR: Beyond the Grid. A small robot with one very large eye wakes up tw
 icon 28
 opens Applications/VECTOR
 picture vector.jpg
-file vector-1.4.nfapp 15635104 de467c136c6b801c37b82e8b5cc28ede68730343ec471fc9c4d0f413f2bed8bc
-* Trophies and a best score, which the Games Room keeps on its shelf
+file vector-1.5.nfapp 15635760 e797c4392c0a022d576b02fd871363f5f1bdda26d2a2a7ac1f774b3e4e9ff2e9
+* A new camera: it sits higher, so you can see where you will land
+* Walls, crates and bosses turn see-through when they get between you and VECTOR
+* It keeps up with big springs and long falls, and no longer lurches round corners
 
 item Square Go
 version 1.3
