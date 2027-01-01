@@ -3,6 +3,24 @@
 # catalogue.txt from the two. Plain letters only.
 
 [[item]]
+name = "Ninefold Radio"
+shelf = "Applications"
+icon = "radio_app"
+picture = "ninefold-radio.jpg"
+line = "A station inside your computer"
+about = """Nine records, all our own, by bands that do not exist, with Rosalind Peck to play them, Gerald Ottershaw to read the news and Terry Nibbs to sell you things you do not need.
+The news is about your computer: what you opened today, how full the Bin is, and what Edwin has been up to. It needs no Internet, and nobody else can hear it. Needs Ninefold 1.9."""
+
+[[item]]
+name = "Earshot"
+shelf = "Internet"
+icon = "earshot_app"
+picture = "earshot.jpg"
+line = "Podcasts, and where you got to"
+about = """Find a podcast, follow it, and its new episodes are waiting for you each day. Listen as it comes, or keep it on the card for later.
+Stop half way, and it carries on from there; faster or slower, back fifteen seconds, and a timer for falling asleep to. Free, with no account."""
+
+[[item]]
 name = "It Was Like That"
 shelf = "Games"
 icon = "innocent_app"
