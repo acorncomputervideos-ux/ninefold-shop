@@ -3,6 +3,16 @@
 # catalogue.txt from the two. Plain letters only.
 
 [[item]]
+name = "The Sunday Run"
+shelf = "Games"
+icon = "sundayrun_app"
+picture = "the-sunday-run.jpg"
+line = "A borrowed sports car, a cat, and home in time for tea"
+about = """Gran's good car, Edwin in the front seat and five stretches of road before your tea goes cold. Slide through the bends, squeeze past the vans,
+shake off the Wardens and choose your way at every fork: country lanes, storm, snow, the red bridge and a mile of neon. Twelve places, three ways home,
+four songs on the radio, ghosts to race against the clock. Keyboard or controller, in a window or the whole screen."""
+
+[[item]]
 name = "Ninefold Radio"
 shelf = "Applications"
 icon = "radio_app"
