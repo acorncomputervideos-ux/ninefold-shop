@@ -1,5 +1,5 @@
 Ninefold Shelf 1
-issue 109
+issue 111
 date 1 January 2027
 sheet icons-98890b43.png
 
@@ -71,19 +71,19 @@ file edwin-s-night-out-1.3.nfapp 2205183 2d7390812adc8bd52e7d60b34171c0074a5a046
 * Trophies and a best score, which the Games Room keeps on its shelf
 
 item Ninefold
-version 2.2.1
+version 2.2.2
 shelf System
 by Indigo Computers
 needs 1.0
 line The system itself
 about The newest Ninefold. It is fetched like everything else here, and Software Update then installs it as the computer restarts. Your documents and settings are left alone, and the version before is kept.
 icon 5
-file ninefold-2.2.1-update.zip 55640727 da122aa63a853436a34b894bf22aae277e20b72b3fa96268defcba006228c69f
-* Ninefold 2.2.1. The welcome's music is music again: it had turned into hiss. Films with MP3 sound would have hissed too
-* Edwin says he preferred the hiss. He does a good one himself
-* From 2.2: The Fleapit: a little cinema. Put a USB stick of films in and they are on Tonight's Programme. Click one, and the curtains open
-* Space stops and starts it, the arrows skip, F is the full screen and S the subtitles. Leave half way and it keeps your place
-* It shows MP4, MOV and MKV films, the sort a phone or camera makes. You can double-click one in any folder too
+file ninefold-2.2.2-update.zip 55648349 ae640b80f483f785faced01da5ca7244f15459c1ee75673012aeb7a0107b5977
+* Ninefold 2.2.2. Smoother games: their pictures now go in step with your screen, so they glide where they used to judder
+* VECTOR 1.6: all four of the computer's cores draw it now, the camera follows without jolting, and a controller's stick goes exactly where you lean it, at a stroll or a run
+* View > by Name lines up every icon in a window and closes any gaps, even round icons you moved by hand
+* Ninefold Navigator and Earshot manage very long addresses, which is what stopped some BBC podcasts. (For Earshot, get 1.3 from Corner Shop)
+* Edwin leaves gaps on purpose. They are for sitting in
 
 item Death Keeps Time
 version 4.3
@@ -381,19 +381,21 @@ file slime-and-punishment-1.2.nfapp 1106860 57da5f306bcfc2d175cdc58fb98848b207f5
 * Trophies and a best score, which the Games Room keeps on its shelf
 
 item VECTOR
-version 1.5
+version 1.6
 shelf Games
 by Indigo Computers
-needs 2.0
+needs 2.2.2
 line Beyond the Grid. A 3D adventure
 about VECTOR: Beyond the Grid. A small robot with one very large eye wakes up two hundred and fifty years late, in a world whose lights have gone out. A 3D platform adventure through four worlds and twenty-one levels: floating islands, a factory nobody told to stop, a city under the sea, and the Core itself. Jump, spin, dash, pound and pulse; beat four bosses; find the records the Architects left; and decide, at the end, what the Null deserves. Three endings, secret levels, races against the clock, a mine cart with no brakes, and eleven tunes you will be humming. Comes with its own illustrated booklet. Works with a controller. (c) 2026 Indigo Computers.
 icon 28
 opens Applications/VECTOR
 picture vector.jpg
-file vector-1.5.nfapp 15635760 e797c4392c0a022d576b02fd871363f5f1bdda26d2a2a7ac1f774b3e4e9ff2e9
-* A new camera: it sits higher, so you can see where you will land
-* Walls, crates and bosses turn see-through when they get between you and VECTOR
-* It keeps up with big springs and long falls, and no longer lurches round corners
+file vector-1.6.nfapp 15639297 f919db7735e9e82f093fdbfbca1e95aee2f5a37295b979c6ff049e6c36bf1bc7
+* Steadier pictures: all four of the computer's cores draw the game now, in step with your screen
+* The camera follows without jolting, keeps him in the picture, and only comes round when you go that way
+* A controller's stick goes exactly where you lean it, at a stroll or a run, and the right stick turns the camera as gently as you push
+* The mine cart rides far more smoothly
+* The version on the front screen is the right one at last
 
 item Square Go
 version 1.3
