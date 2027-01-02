@@ -3,6 +3,16 @@
 # catalogue.txt from the two. Plain letters only.
 
 [[item]]
+name = "Bedpan Alley"
+shelf = "Games"
+icon = "bedpan_app"
+picture = "bedpan-alley.jpg"
+line = "Would the owner of the frog please come to Reception."
+about = """Run a hospital. People come in with Kettle Knees, a Frog in the Throat or their Head in the Clouds; you draw the rooms on the floor, hire the staff,
+cure what you can and try to stay out of the red. Eight places, from a village with one street and eleven colds to the great city, nineteen things to be the
+matter with somebody, coach parties, a man from the Ministry, and a goose. Nobody dies. Mouse, keyboard or controller, in a window or the whole screen."""
+
+[[item]]
 name = "No Fault Found"
 shelf = "Games"
 icon = "nofault_app"
