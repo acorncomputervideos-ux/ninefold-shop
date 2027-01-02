@@ -1,5 +1,5 @@
 Ninefold Shelf 1
-issue 116
+issue 117
 date 2 January 2027
 sheet icons-1503e8ba.png
 
@@ -176,21 +176,21 @@ file corner-pocket-1.3.nfapp 106297 443aa9edb5ede2f24d2ba3843563437ce7e6e1d2b8f4
 * Trophies and a best score, which the Games Room keeps on its shelf
 
 item Dunfermline Manager
-version 5.0
+version 5.1
 shelf Games
 by Indigo Computers
 needs 2.0
 line Football management, season 1996-97
-about Run Dunfermline, or any of 153 other clubs in the English and Scottish leagues. Buy, sell, pick the team, choose the tactics and watch the match being played, all in 256 colours, as it should be. New: every page drawn again, 24 abilities for each player, orders for one man, comparing, the best eleven, and a front page. Answer the papers, take a challenge, mind the weather, and keep your promises.
+about Run Dunfermline, or any of 153 other clubs in the English and Scottish leagues. Buy, sell, pick the team, choose the tactics and watch the match being played, all in 256 colours, as it should be. New: the footballers are smaller and far better animated. They run, turn, tackle, head, dive and celebrate properly, on a pitch that now looks the right size. Every page was drawn again in version 5, with 24 abilities for each player, orders for one man, and a front page.
 icon 12
 opens Applications/Dunfermline Manager
 picture dunfermline-manager.jpg
-file dunfermline-manager-5.0.nfapp 1525801 f561a982a2139b72dd88e77d7f557fa98a71489a9a1cdbb718cbb3fa2fd7d8eb
-* Every page drawn again: big names in the club's colours, grey buttons that say what is behind them, numbers in blue boxes, and a picture behind it all
-* Today: a front page with everything on it, and a way to everywhere
-* 24 abilities for each player, out of 20, and what the coaches make of him
-* What each player did, season by season
-* Orders for one man: get forward, stay back or roam, with arrows on the pitch
+file dunfermline-manager-5.1.nfapp 1687216 8e7a53b763ac70df76bc9a440151e02abd1bb4b5aa5c663021b5a6c2d24b1f3f
+* Smaller footballers, so the pitch and goals look the right size
+* Proper running, jogging, turning, kicking and heading, from eight sides
+* Keepers dive along the line and get up again; tackles slide, and fouls hurt
+* Scorers run off with their arms out and finish on their knees
+* A smaller ball, softer shadows, and shirts that are still black and white stripes
 
 item Ninefold Doom
 version 1.0
