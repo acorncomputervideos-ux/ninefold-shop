@@ -3,6 +3,14 @@
 # catalogue.txt from the two. Plain letters only.
 
 [[item]]
+name = "Must Be This Tall"
+shelf = "Games"
+icon = "tall_app"
+picture = "must-be-this-tall.jpg"
+line = "The Management accepts no responsibility for hats."
+about = """Run a seaside funfair. Put down seven donkeys on a roundabout, the Bouncy Haggis and the big wheel, rope off a queue, and open the gate. Sell chips and tea to people who are about to be upside down. Take a roller coaster off the shelf, or build your own a piece at a time: up, over, round and through a loop, with the cars off on a trial run as soon as the last piece is on. Sunsets, lamps at night, rain on bank holidays, seagulls, school buses, and a big goose with somebody in it. Eight parks along the coast, each with stars to win. Mouse, keyboard or controller. Needs Ninefold 2.2.2 or newer."""
+
+[[item]]
 name = "Bedpan Alley"
 shelf = "Games"
 icon = "bedpan_app"
