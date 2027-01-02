@@ -1,10 +1,10 @@
 Ninefold Shelf 1
-issue 122
+issue 124
 date 2 January 2027
 sheet icons-841569d8.png
 
 item Must Be This Tall
-version 1.0
+version 1.1
 shelf Games
 by Indigo Computers
 needs 2.2.2
@@ -13,15 +13,13 @@ about Run a seaside funfair. Put down seven donkeys on a roundabout, the Bouncy 
 icon 0
 opens Applications/Must Be This Tall
 picture must-be-this-tall.jpg
-file must-be-this-tall-1.0.nfapp 5409089 6137548d7aaa1edebf50b666ac5f2b163691e3022556be698bbafe2e017a0a08
-* A seaside funfair of your own: thirteen rides, chips, tea and a big goose
-* Build a roller coaster a piece at a time, or take one off the shelf
-* Eight parks along the coast, with stars to win in each
-* Two new tunes, one of them on a real old organ
-* Mouse, keyboard or controller. Trophies in the Games Room
+file must-be-this-tall-1.1.nfapp 5409346 a35e850bc6a15c01effc5104fc69f1a3b108508f5f65e76b66e038bead3c1321
+* Far fewer people at once, so that you can see the rides
+* Each of them spends more, and rides cost less to run
+* The park on the title screen leaves some grass
 
 item Bedpan Alley
-version 1.0
+version 1.1
 shelf Games
 by Indigo Computers
 needs 2.2.2
@@ -30,12 +28,9 @@ about Run a hospital. People come in with Kettle Knees, a Frog in the Throat or 
 icon 1
 opens Applications/Bedpan Alley
 picture bedpan-alley.jpg
-file bedpan-alley-1.0.nfapp 4471735 6fdb8178193fd655dea28b3536f5fc80bef57ac9c11a9f9faa5ee1149b3e92cb
-* Eight hospitals, from Little Coughing to Harley Alley, with three stars to win in each
-* Nineteen things that can be the matter with you, and machines for most of them
-* Draw rooms on the floor, hire doctors, nurses, porters and receptionists, and mind they get a sit down
-* Two tunes, a tannoy, a cat and a goose
-* Mouse, keyboard or controller, in a window or the whole screen
+file bedpan-alley-1.1.nfapp 4471588 c949617fc0962e307d98a0b96d408f5728cd4d9a2e331e2c4ab31aa6c9727e0a
+* Far fewer patients at once, and a calmer corridor
+* Each cure pays a little more, to match
 
 item No Fault Found
 version 1.0
