@@ -1,5 +1,5 @@
 Ninefold Shelf 1
-issue 124
+issue 125
 date 2 January 2027
 sheet icons-841569d8.png
 
@@ -151,19 +151,19 @@ file edwin-s-night-out-1.3.nfapp 2205183 2d7390812adc8bd52e7d60b34171c0074a5a046
 * Trophies and a best score, which the Games Room keeps on its shelf
 
 item Ninefold
-version 2.2.5
+version 2.3
 shelf System
 by Indigo Computers
 needs 1.0
 line The system itself
 about The newest Ninefold. It is fetched like everything else here, and Software Update then installs it as the computer restarts. Your documents and settings are left alone, and the version before is kept.
 icon 10
-file ninefold-2.2.5-update.zip 79695325 67ccd22d74f3af0befa8e5aff867adfc3f2a772331a47f3736a5f86d7a08f8b4
-* Ninefold 2.2.5. Ready for Must Be This Tall, new in Corner Shop: a seaside funfair of your own, and roller coasters you build a piece at a time
-* Its controller buttons, trophies and place in the Games Room are all here
-* Edwin is exactly this tall, and would like it put in writing
-* From 2.2.4. Ready for Bedpan Alley, new in Corner Shop: run a hospital, cure Kettle Knees, and keep the goose out
-* Its controller buttons, trophies and place in the Games Room are all here
+file ninefold-2.3-update.zip 79704929 d155eb17fb644dac70cfdea2f3fa62322c2c7c0e5fe38ece5d9aa93de73132fe
+* Ninefold 2.3. Hop between programs: hold the raspberry key (or Alt) and tap Tab, and everything that is open pops up as big icons. Let go to switch. Q quits the one that is chosen
+* If a program stops by itself, Ninefold says why in plain words, offers to open it again, and keeps a short report
+* A quicker start. The Applications folder no longer stops to think before it shows its icons
+* Notes scrolls now, which a notepad probably should. Opening and saving begin in Documents, not among your programs
+* Dozens of rough edges sanded off: long names in the Launcher, grey corners at night, and menus that stay bright over dark things
 
 item Death Keeps Time
 version 4.3
